@@ -1,0 +1,11 @@
+{
+ "page": "index.html",
+ "url": null,
+ "root": null,
+ "kind": "service",
+ "category": "Full-stack and Microsoft 365 development",
+ "primary": "Start a project",
+ "rounds": 3,
+ "start": "2026-12-14T23:30:26.616Z",
+ "by": "gate.mjs --start"
+}

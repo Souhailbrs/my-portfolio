@@ -1,490 +1,651 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-type="service">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <title>Souhail Bourassi | Full Stack Developer</title>
-    <meta name="description" content="Souhail Bourassi — Full Stack Developer and SharePoint & Power Platform specialist based in Casablanca, Morocco.">
-    <meta name="theme-color" content="#08070d">
-    <meta property="og:title" content="Souhail Bourassi | Full Stack Developer">
-    <meta property="og:description" content="Full Stack Developer and SharePoint & Power Platform specialist.">
-    <meta property="og:image" content="assets/imgs/freelancer/h2.png">
-    <link rel="icon" href="assets/imgs/favicon.ico">
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Souhail Bourassi · Full-stack &amp; Microsoft 365 developer in Casablanca</title>
+    <meta name="description" content="Souhail Bourassi builds custom web apps, Power Platform automation, SharePoint intranets and Microsoft 365, Intune, Azure and Purview setups from Casablanca, Morocco.">
+    <meta name="page-type" content="service">
+    <meta name="site-kind" content="other">
+    <meta name="theme-color" content="#0a0e14">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Souhail Bourassi · Full-stack &amp; Microsoft 365 developer">
+    <meta property="og:description" content="Custom apps, Power Platform automation, SharePoint and Microsoft 365 administration from Casablanca.">
+    <meta property="og:image" content="share.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="preload" as="image" href="assets/imgs/freelancer/h2.png" fetchpriority="high">
+    <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Caveat+Brush&amp;family=Inter+Tight:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+    <link rel="preload" as="image" href="assets/imgs/hero/souhail-1800.webp" imagesrcset="assets/imgs/hero/souhail-1000.webp 1000w, assets/imgs/hero/souhail-1800.webp 1800w" imagesizes="(max-width: 700px) 160vw, 100vw">
     <link rel="stylesheet" href="assets/css/site.css">
-
-    <script type="importmap">
-        { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
-    </script>
 </head>
+<body class="is-hero">
+<a class="skip-link" href="#main">Skip to content</a>
 
-<body>
-    <a class="skip-link" href="#main">Skip to content</a>
+<!-- ============ Nav tags ============ -->
+<header class="tags-nav" aria-label="Main">
+    <a class="tag tag-logo" href="#top" data-studio aria-label="Souhail Bourassi, back to the start">SB</a>
+    <a class="tag tag-studio" href="#top" data-studio>my studio</a>
+    <nav class="tags-links" aria-label="Sections">
+        <a class="tag" href="#services">services</a>
+        <a class="tag tag-hide-sm" href="#experience">experience</a>
+        <a class="tag" href="#contact">contacts</a>
+    </nav>
+    <a class="tag tag-cta" href="#contact">start a project</a>
+</header>
 
-    <svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs><filter id="portrait-alpha" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncA type="linear" slope="1.603773585" intercept="-0.603773585"/></feComponentTransfer></filter></defs></svg>
+<!-- ============ Stage: photo hero + laptop cases ============ -->
+<div class="stage" id="top" data-stage>
+    <section class="hero" aria-labelledby="hero-title" data-enter>
+        <div class="world" data-world>
+            <div class="scene" aria-hidden="true">
+                <img class="scene-plate" src="assets/imgs/hero/souhail-1800.webp" srcset="assets/imgs/hero/souhail-1000.webp 1000w, assets/imgs/hero/souhail-1800.webp 1800w" sizes="(max-width: 700px) 160vw, 100vw" alt="" width="1800" height="2406" fetchpriority="high">
+            </div>
+            <p class="wordmark" aria-hidden="true">BOURASSI</p>
+            <div class="scene scene-front" aria-hidden="true">
+                <img class="scene-cut" src="assets/imgs/hero/souhail-cut-1800.webp" srcset="assets/imgs/hero/souhail-cut-1000.webp 1000w, assets/imgs/hero/souhail-cut-1800.webp 1800w" sizes="(max-width: 700px) 160vw, 100vw" alt="" width="1800" height="2406">
+            </div>
+            <p class="script" aria-hidden="true">hello, I&rsquo;m Souhail</p>
+            <div class="hero-shade" aria-hidden="true"></div>
 
-    <!-- ============ Navigation ============ -->
-    <header class="nav" data-nav>
-        <div class="nav-inner">
-            <a class="nav-logo" href="#home" aria-label="Souhail Bourassi — back to top">
-                <span class="nav-logo-mark" aria-hidden="true">SB</span>
-                <span class="nav-logo-text">Souhail Bourassi</span>
-            </a>
-            <nav aria-label="Primary">
-                <ul class="nav-links">
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#experience">Experience</a></li>
-                    <li><a href="#certifications">Certifications</a></li>
-                    <li><a href="#testimonials">Testimonials</a></li>
-                </ul>
-            </nav>
-            <a class="btn btn-primary btn-sm" href="#contact">Let&rsquo;s talk <span aria-hidden="true">&#8599;</span></a>
-        </div>
-    </header>
-
-    <main id="main">
-
-        <!-- ============ Hero ============ -->
-        <section id="home" class="hero" aria-labelledby="hero-title">
-            <canvas class="hero-canvas" aria-hidden="true"></canvas>
-            <div class="hero-grid-floor" aria-hidden="true"></div>
-
-            <div class="container hero-layout">
-                <div class="hero-copy">
-                    <p class="status-pill"><span class="status-dot" aria-hidden="true"></span>Available for new projects</p>
-                    <p class="hero-intro">Hello, I&rsquo;m</p>
-                    <h1 id="hero-title">Souhail <span class="text-gradient">Bourassi.</span></h1>
-                    <p class="hero-description">Full Stack Developer &amp; SharePoint and Power Platform specialist. Building thoughtful digital solutions from Casablanca, Morocco.</p>
-                    <div class="hero-actions">
-                        <a href="#contact" class="btn btn-primary">Let&rsquo;s talk <span aria-hidden="true">&#8599;</span></a>
-                        <a href="#services" class="btn btn-ghost">Explore my expertise <span aria-hidden="true">&#8595;</span></a>
-                    </div>
-                    <a class="hero-credentials" href="#certifications">
-                        <img src="assets/imgs/certifications/microsoft.svg" alt="" width="16" height="16">
-                        <span>Microsoft Certified: PL-900 &amp; PL-400 <span aria-hidden="true">&middot;</span> OpenAI certificates</span>
-                    </a>
-                    <dl class="hero-stats">
-                        <div><dt>Years of experience</dt><dd>+5</dd></div>
-                        <div><dt>Clients</dt><dd>24</dd></div>
-                        <div><dt>Client rating</dt><dd>4.9<span class="stat-star" aria-hidden="true">&#9733;</span></dd></div>
-                    </dl>
-                </div>
-
-                <div class="hero-stage" data-tilt-stage>
-                    <div class="portrait-card" data-tilt-card>
-                        <div class="portrait-floor" aria-hidden="true"></div>
-                        <div class="portrait-glow" aria-hidden="true"></div>
-                        <div class="portrait-frame" aria-hidden="true"><span class="frame-depth"></span><span class="frame-depth"></span><span class="frame-depth"></span></div>
-                        <img class="portrait-img" src="assets/imgs/freelancer/h2.png" alt="Portrait of Souhail Bourassi" width="704" height="1189" fetchpriority="high">
-                        <div class="portrait-fade" aria-hidden="true"></div>
-                        <div class="portrait-badge portrait-badge-top" aria-hidden="true">
-                            <span class="mono">EXPERTISE</span>
-                            <strong>SharePoint &amp; Power Platform</strong>
-                        </div>
-                        <div class="portrait-badge portrait-badge-bottom" aria-hidden="true">
-                            <span class="mono">NOW</span>
-                            <strong>Full Stack Developer</strong>
-                        </div>
-                    </div>
-                </div>
+            <!-- Laptop: the dive target -->
+            <div class="laptop" data-dive aria-hidden="true">
+                <span class="laptop-lid">
+                    <span class="laptop-cam" aria-hidden="true"></span>
+                    <span class="laptop-screen" data-screen aria-hidden="true">
+                        <span class="boot">
+                            <span class="boot-top"><span>SB/OS</span><span class="boot-dot"></span></span>
+                            <span class="boot-grid">
+                                <img src="assets/imgs/freelancer/skills/vector/react.svg" alt="">
+                                <img src="assets/imgs/freelancer/skills/vector/powerautomate.svg" alt="">
+                                <img src="assets/imgs/freelancer/skills/vector/sharepoint.svg" alt="">
+                                <img src="assets/imgs/freelancer/skills/office365.svg" alt="">
+                                <img src="assets/imgs/freelancer/skills/intune.svg" alt="">
+                                <img src="assets/imgs/freelancer/skills/vector/powershell.svg" alt="">
+                                <img src="assets/imgs/freelancer/skills/purview.svg" alt="">
+                                <img src="assets/imgs/freelancer/skills/normalized/daxium.svg" alt="">
+                            </span>
+                            <span class="boot-line">8 services inside<span class="caret"></span></span>
+                        </span>
+                    </span>
+                </span>
+                <span class="laptop-base"><span class="laptop-notch"></span></span>
             </div>
 
-            <ul class="sr-only" aria-label="Technologies I use">
-                <li>SharePoint</li><li>Power Automate</li><li>Power Apps</li><li>Power BI</li><li>Microsoft Azure</li><li>Microsoft Intune</li><li>React</li><li>PowerShell</li>
-            </ul>
-
-            <a class="scroll-cue" href="#idea" aria-label="Scroll to next section"><span aria-hidden="true"></span></a>
-        </section>
-
-        <!-- ============ Idea bridge ============ -->
-        <section id="idea" class="idea section" aria-labelledby="idea-heading">
-            <div class="container idea-layout">
-                <div class="idea-copy reveal">
-                    <p class="eyebrow">A little idea. A lot of possibility.</p>
-                    <h2 id="idea-heading" class="display">From <em>what if</em> to <span class="text-gradient">what&rsquo;s next.</span></h2>
-                    <a class="link-arrow" href="#services">See how I can help <span aria-hidden="true">&#8599;</span></a>
+            <!-- Lanyard badge -->
+            <div class="lanyard" aria-label="Developer pass">
+                <span class="strap" aria-hidden="true"><span>SOUHAIL BOURASSI · FULL STACK · MICROSOFT 365 · SOUHAIL BOURASSI · FULL STACK ·</span></span>
+                <div class="badge" data-badge>
+                    <span class="badge-clip" aria-hidden="true"></span>
+                    <span class="badge-hole" aria-hidden="true"></span>
+                    <div class="badge-head"><span>DEVELOPER PASS</span><span>2026</span></div>
+                    <img class="badge-photo" src="assets/imgs/hero/souhail-badge.webp" alt="Souhail Bourassi" width="360" height="360">
+                    <p class="badge-name">S. BOURASSI</p>
+                    <dl class="badge-rows">
+                        <div><dt>FOCUS</dt><dd>Full stack · M365</dd></div>
+                        <div><dt>BASE</dt><dd>Casablanca</dd></div>
+                        <div><dt>SINCE</dt><dd>2020</dd></div>
+                        <div><dt>EMAIL</dt><dd><a href="mailto:souhailbourassi@gmail.com">souhailbourassi@gmail.com</a></dd></div>
+                    </dl>
+                    <span class="badge-code" aria-hidden="true"></span>
                 </div>
-                <ol class="idea-path" aria-label="From idea to automation">
-                    <li class="idea-step reveal" style="--d:0">
-                        <span class="cube" aria-hidden="true"><span class="cube-face"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 17v-1c0-2-4-3-4-7a7 7 0 0 1 14 0c0 4-4 5-4 7v1M9 17h6M10 21h4M10 8c0-1 1-2 2-2"/></svg></span></span>
-                        <span class="mono step-num">01</span><h3>Idea</h3><p>Your challenge</p>
-                    </li>
-                    <li class="idea-step reveal" style="--d:1">
-                        <span class="cube" aria-hidden="true"><span class="cube-face"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m7 7-5 5 5 5m10-10 5 5-5 5m-3-14-4 18"/></svg></span></span>
-                        <span class="mono step-num">02</span><h3>Build</h3><p>A working solution</p>
-                    </li>
-                    <li class="idea-step reveal" style="--d:2">
-                        <span class="cube" aria-hidden="true"><span class="cube-face"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m14 2-10 12h7l-1 8 10-12h-7z"/></svg></span></span>
-                        <span class="mono step-num">03</span><h3>Automate</h3><p>Less busywork</p>
-                    </li>
+            </div>
+        </div>
+
+        <div class="hero-copy">
+            <p class="eyebrow">Casablanca, Morocco · building since 2020</p>
+            <h1 id="hero-title"><span class="sr-only">Souhail Bourassi, </span>Full-stack &amp; Microsoft&nbsp;365 developer</h1>
+            <p class="hero-sub">Custom web apps, Power Platform automation, SharePoint intranets and Microsoft&nbsp;365 administration for teams that want less busywork. 5+ years, 24 clients.</p>
+            <div class="hero-actions">
+                <a class="btn btn-primary" href="#contact">Start a project</a>
+                <a class="btn btn-ghost" href="#services" data-dive>See the 8 services</a>
+            </div>
+            <a class="hero-cred" href="#certifications"><img src="assets/imgs/certifications/microsoft.svg" alt="" width="16" height="16"> Microsoft Certified PL-900 &amp; PL-400</a>
+        </div>
+
+        <button class="scroll-hint" type="button" data-dive>
+            <span>scroll into the work</span>
+            <span class="drip" aria-hidden="true"><span class="bead"></span></span>
+        </button>
+    </section>
+
+    <!-- ============ Laptop screen: the 8 service cases ============ -->
+    <section class="cases" id="cases" aria-label="Services on the laptop screen" data-cases inert>
+        <div class="bezel" aria-hidden="true"><span class="bezel-cam"></span></div>
+
+        <div class="case-track">
+            <!-- 01 Full stack -->
+            <article class="case" data-case aria-labelledby="c1-title">
+                <div class="case-copy">
+                    <p class="case-key">// full-stack</p>
+                    <p class="case-desc">&mdash; From a first idea to a working product: custom web, mobile and desktop applications built around the way your team works.</p>
+                </div>
+                <div class="win">
+                    <div class="win-bar"><i></i><i></i><i></i><img src="assets/imgs/freelancer/skills/vector/laravel.svg" alt=""><span>orders.app &middot; Laravel + React</span></div>
+                    <div class="win-body ill-app" aria-hidden="true">
+                        <div class="app">
+                            <div class="app-side"><b>O</b><i class="on"></i><i></i><i></i><i></i></div>
+                            <div class="app-main">
+                                <div class="app-top"><strong>Orders</strong><span class="app-search">Search orders&hellip;</span><span class="app-avatar">SB</span></div>
+                                <div class="kpis">
+                                    <div class="kpi"><small>Orders today</small><b>128</b><em>+12%</em></div>
+                                    <div class="kpi"><small>Revenue</small><b>46.2k</b><em>+8%</em></div>
+                                    <div class="kpi"><small>To ship</small><b>9</b><em class="kpi-warn">today</em></div>
+                                </div>
+                                <div class="app-chart">
+                                    <svg viewBox="0 0 300 80" preserveAspectRatio="none"><path class="chart-area" d="M0 62 C30 58 40 40 70 44 S120 60 150 38 S210 20 240 28 S280 10 300 8 V80 H0Z"/><path class="chart-line" pathLength="100" d="M0 62 C30 58 40 40 70 44 S120 60 150 38 S210 20 240 28 S280 10 300 8"/></svg>
+                                </div>
+                                <div class="app-rows">
+                                    <span><i>#1042</i>Casablanca store<em class="st-ok">Paid</em></span>
+                                    <span><i>#1041</i>Online shop<em class="st-run">Packing</em></span>
+                                    <span><i>#1040</i>Rabat store<em class="st-ok">Paid</em></span>
+                                </div>
+                            </div>
+                        </div>
+                        <pre class="code-float"><span class="c-k">Route</span>::get(<span class="c-s">'/orders'</span>, [OrderController::<span class="c-k">class</span>, <span class="c-s">'index'</span>]);
+<span class="c-k">return</span> Order::with(<span class="c-s">'store'</span>)-&gt;latest()-&gt;paginate(<span class="c-n">20</span>);
+<span class="c-c">// Orders.jsx</span>
+<span class="c-k">const</span> { data } = useOrders();
+<span class="c-k">return</span> &lt;<span class="c-f">OrdersTable</span> rows={data} /&gt;;</pre>
+                        <div class="phone-float">
+                            <span class="pf-notch"></span>
+                            <strong>Orders</strong>
+                            <span class="pf-kpi"><small>Today</small><b>128</b></span>
+                            <span class="pf-row"><i></i>#1042<em></em></span>
+                            <span class="pf-row"><i></i>#1041<em class="run"></em></span>
+                            <span class="pf-row"><i></i>#1040<em></em></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="ticket">
+                    <p class="ticket-no">N&deg; 01</p>
+                    <h2 class="ticket-title" id="c1-title">Full stack apps</h2>
+                    <dl class="ticket-rows">
+                        <div><dt>Stack</dt><dd>Laravel · React · Angular</dd></div>
+                        <div><dt>Also</dt><dd>C# / .NET · Vue · Flutter</dd></div>
+                        <div><dt>Ships</dt><dd>Web, mobile, desktop</dd></div>
+                    </dl>
+                    <div class="ticket-icons"><img src="assets/imgs/freelancer/skills/vector/laravel.svg" alt="Laravel"><img src="assets/imgs/freelancer/skills/vector/react.svg" alt="React"><img src="assets/imgs/freelancer/skills/vector/angular.svg" alt="Angular"><img src="assets/imgs/freelancer/skills/vector/csharp.svg" alt="C#"><img src="assets/imgs/freelancer/skills/vector/flutter.svg" alt="Flutter"></div>
+                </div>
+            </article>
+
+            <!-- 02 Power Platform -->
+            <article class="case" data-case aria-labelledby="c2-title">
+                <div class="case-copy">
+                    <p class="case-key">// power-platform</p>
+                    <p class="case-desc">&mdash; Repetitive tasks become connected workflows, practical business apps and clear Power BI dashboards.</p>
+                </div>
+                <div class="win">
+                    <div class="win-bar"><i></i><i></i><i></i><img src="assets/imgs/freelancer/skills/vector/powerautomate.svg" alt=""><span>Purchase request &middot; cloud flow</span></div>
+                    <div class="win-body ill-flow" aria-hidden="true">
+                        <div class="pa-phone">
+                            <span class="pf-notch"></span>
+                            <strong>New request</strong>
+                            <span class="pa-field"><small>Item</small>Laptops &times; 6</span>
+                            <span class="pa-field"><small>Amount</small>7,500 MAD</span>
+                            <span class="pa-field"><small>Needed by</small>Friday</span>
+                            <span class="pa-submit">Submit</span>
+                        </div>
+                        <div class="flow">
+                            <svg viewBox="0 0 600 360" preserveAspectRatio="none">
+                                <path id="f-a" d="M300 58 V122"/>
+                                <path id="f-b" d="M300 158 C300 196 105 186 105 228"/>
+                                <path id="f-c" d="M300 158 V228"/>
+                                <path id="f-d" d="M300 158 C300 196 495 186 495 228"/>
+                                <path id="f-e" d="M105 266 C105 300 300 292 300 310"/>
+                                <path id="f-f" d="M300 266 V310"/>
+                                <path id="f-g" d="M495 266 C495 300 300 292 300 310"/>
+                                <path class="pulse" d="M0 0h.01"><animateMotion dur="3.6s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.28;1" calcMode="linear"><mpath href="#f-a"/></animateMotion><animate attributeName="opacity" dur="3.6s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;.03;.25;.28;1"/></path>
+                                <path class="pulse" d="M0 0h.01"><animateMotion dur="3.6s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;.32;.6;1" calcMode="linear"><mpath href="#f-b"/></animateMotion><animate attributeName="opacity" dur="3.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;.32;.35;.57;.6;1"/></path>
+                                <path class="pulse" d="M0 0h.01"><animateMotion dur="3.6s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;.32;.6;1" calcMode="linear"><mpath href="#f-c"/></animateMotion><animate attributeName="opacity" dur="3.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;.32;.35;.57;.6;1"/></path>
+                                <path class="pulse" d="M0 0h.01"><animateMotion dur="3.6s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;.32;.6;1" calcMode="linear"><mpath href="#f-d"/></animateMotion><animate attributeName="opacity" dur="3.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;.32;.35;.57;.6;1"/></path>
+                                <path class="pulse" d="M0 0h.01"><animateMotion dur="3.6s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;.64;.9;1" calcMode="linear"><mpath href="#f-e"/></animateMotion><animate attributeName="opacity" dur="3.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;.64;.67;.87;.9;1"/></path>
+                                <path class="pulse" d="M0 0h.01"><animateMotion dur="3.6s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;.64;.9;1" calcMode="linear"><mpath href="#f-f"/></animateMotion><animate attributeName="opacity" dur="3.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;.64;.67;.87;.9;1"/></path>
+                                <path class="pulse" d="M0 0h.01"><animateMotion dur="3.6s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;.64;.9;1" calcMode="linear"><mpath href="#f-g"/></animateMotion><animate attributeName="opacity" dur="3.6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;.64;.67;.87;.9;1"/></path>
+                            </svg>
+                            <span class="node" style="--x:50%;--y:10%"><img src="assets/imgs/freelancer/skills/vector/powerapps.svg" alt=""><span><small>Trigger</small>Request submitted</span></span>
+                            <span class="node node-if" style="--x:50%;--y:39%"><span><small>Condition</small>Over 5,000 MAD?</span></span>
+                            <span class="node" style="--x:17.5%;--y:68.5%"><img src="assets/imgs/freelancer/skills/vector/powerautomate.svg" alt=""><span><small>Approval</small>Ask the manager</span></span>
+                            <span class="node" style="--x:50%;--y:68.5%"><img src="assets/imgs/freelancer/skills/vector/sharepoint.svg" alt=""><span><small>SharePoint</small>Add list item</span></span>
+                            <span class="node" style="--x:82.5%;--y:68.5%"><img src="assets/imgs/freelancer/skills/office365.svg" alt=""><span><small>Outlook</small>Email finance</span></span>
+                            <span class="node node-end" style="--x:50%;--y:92%"><img src="assets/imgs/freelancer/skills/vector/powerbi.svg" alt=""><span><small>Power BI</small>Refresh the report</span></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="ticket">
+                    <p class="ticket-no">N&deg; 02</p>
+                    <h2 class="ticket-title" id="c2-title">Power Platform</h2>
+                    <dl class="ticket-rows">
+                        <div><dt>Apps</dt><dd>Power Apps</dd></div>
+                        <div><dt>Flows</dt><dd>Power Automate</dd></div>
+                        <div><dt>Reports</dt><dd>Power BI</dd></div>
+                    </dl>
+                    <div class="ticket-icons"><img src="assets/imgs/freelancer/skills/vector/powerapps.svg" alt="Power Apps"><img src="assets/imgs/freelancer/skills/vector/powerautomate.svg" alt="Power Automate"><img src="assets/imgs/freelancer/skills/vector/powerbi.svg" alt="Power BI"></div>
+                </div>
+            </article>
+
+            <!-- 03 SharePoint -->
+            <article class="case" data-case aria-labelledby="c3-title">
+                <div class="case-copy">
+                    <p class="case-key">// sharepoint</p>
+                    <p class="case-desc">&mdash; Team sites that keep documents organised, extended with custom SPFx web parts that put the right tools in front of people.</p>
+                </div>
+                <div class="win">
+                    <div class="win-bar"><i></i><i></i><i></i><img src="assets/imgs/freelancer/skills/vector/sharepoint.svg" alt=""><span>Operations hub &middot; SharePoint</span></div>
+                    <div class="win-body ill-sp" aria-hidden="true">
+                        <div class="sp-nav"><b>OH</b><strong>Operations hub</strong><span class="on">Home</span><span>Documents</span><span>Requests</span><span>Team</span></div>
+                        <div class="sp-hero"><strong>Good morning, team</strong><span>Everything you need for the week, in one place.</span></div>
+                        <div class="sp-grid">
+                            <div class="sp-news">
+                                <p class="sp-h">News</p>
+                                <span class="sp-card sp-c1"><i></i><b>New expense policy</b><small>Finance &middot; 2 min read</small></span>
+                                <span class="sp-card sp-c2"><i></i><b>Laptop refresh starts Monday</b><small>IT &middot; 1 min read</small></span>
+                                <div class="sp-links"><span>Templates</span><span>Holidays</span><span>IT help</span></div>
+                            </div>
+                            <div class="sp-part">
+                                <p class="sp-part-tag"><img src="assets/imgs/freelancer/skills/spfx.svg" alt="">Requests &middot; SPFx web part</p>
+                                <span class="sp-row"><i></i>Leave request<em>Approved</em></span>
+                                <span class="sp-row"><i></i>New laptop<em class="pend">Pending</em></span>
+                                <span class="sp-row"><i></i>Site access<em>Approved</em></span>
+                                <span class="sp-new">+ New request</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="ticket">
+                    <p class="ticket-no">N&deg; 03</p>
+                    <h2 class="ticket-title" id="c3-title">SharePoint &amp; SPFx</h2>
+                    <dl class="ticket-rows">
+                        <div><dt>Sites</dt><dd>Team &amp; communication</dd></div>
+                        <div><dt>Extends</dt><dd>Custom SPFx web parts</dd></div>
+                        <div><dt>Keeps</dt><dd>Documents in order</dd></div>
+                    </dl>
+                    <div class="ticket-icons"><img src="assets/imgs/freelancer/skills/vector/sharepoint.svg" alt="SharePoint"><img src="assets/imgs/freelancer/skills/spfx.svg" alt="SPFx"></div>
+                </div>
+            </article>
+
+            <!-- 04 Microsoft 365 admin -->
+            <article class="case" data-case aria-labelledby="c4-title">
+                <div class="case-copy">
+                    <p class="case-key">// m365-admin</p>
+                    <p class="case-desc">&mdash; User and license administration, service configuration and the day-to-day Microsoft 365 support that keeps a workspace tidy.</p>
+                </div>
+                <div class="win">
+                    <div class="win-bar"><i></i><i></i><i></i><img src="assets/imgs/freelancer/skills/office365.svg" alt=""><span>Microsoft 365 admin center</span></div>
+                    <div class="win-body ill-admin" aria-hidden="true">
+                        <div class="adm-rail"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+                        <div class="adm-table">
+                            <div class="adm-head"><strong>Active users</strong><span class="adm-btn">+ Add a user</span></div>
+                            <span class="adm-cols"><span>Name</span><span>License</span></span>
+                            <span class="adm-row adm-new"><b>NH</b>New hire<em class="lic">Assigning&hellip;</em></span>
+                            <span class="adm-row"><b>SL</b>Sales lead<em>Microsoft 365 E3</em></span>
+                            <span class="adm-row"><b>AC</b>Accountant<em>Microsoft 365 E3</em></span>
+                            <span class="adm-row"><b>IT</b>IT support<em>Microsoft 365 E5</em></span>
+                            <span class="adm-row"><b>RC</b>Reception<em>Business Basic</em></span>
+                        </div>
+                        <div class="adm-side">
+                            <div class="donut-wrap"><svg viewBox="0 0 120 120" class="donut"><circle cx="60" cy="60" r="46"/><circle class="donut-v" cx="60" cy="60" r="46" pathLength="100"/></svg><span><b>42</b>of 50</span></div>
+                            <p>Licenses in use</p>
+                            <span class="adm-pill">&#10003; MFA on for all users</span>
+                            <span class="adm-pill adm-pill-2">&#10003; Shared mailbox ready</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="ticket">
+                    <p class="ticket-no">N&deg; 04</p>
+                    <h2 class="ticket-title" id="c4-title">Microsoft 365 admin</h2>
+                    <dl class="ticket-rows">
+                        <div><dt>Users</dt><dd>Accounts &amp; groups</dd></div>
+                        <div><dt>Licenses</dt><dd>Assigned &amp; tracked</dd></div>
+                        <div><dt>Support</dt><dd>Day to day</dd></div>
+                    </dl>
+                    <div class="ticket-icons"><img src="assets/imgs/freelancer/skills/office365.svg" alt="Microsoft 365"></div>
+                </div>
+            </article>
+
+            <!-- 05 Intune -->
+            <article class="case" data-case aria-labelledby="c5-title">
+                <div class="case-copy">
+                    <p class="case-key">// intune</p>
+                    <p class="case-desc">&mdash; Device enrollment, app deployment and configuration policies, managed through Microsoft Intune.</p>
+                </div>
+                <div class="win">
+                    <div class="win-bar"><i></i><i></i><i></i><img src="assets/imgs/freelancer/skills/intune.svg" alt=""><span>Intune &middot; device compliance</span></div>
+                    <div class="win-body ill-intune" aria-hidden="true">
+                        <div class="it-tiles">
+                            <span class="it-tile"><small>Devices</small><b>4</b></span>
+                            <span class="it-tile it-ok"><small>Compliant</small><b class="it-count"></b></span>
+                            <span class="it-tile"><small>Apps deployed</small><b>12</b></span>
+                        </div>
+                        <div class="it-policy"><p><span>Policy &middot; BitLocker required</span><span class="it-pct"></span></p><span class="it-bar"><i></i></span></div>
+                        <span class="it-row" style="--i:0"><svg viewBox="0 0 24 24"><path d="M4 6h16v10H4zM2 19h20"/></svg>LAPTOP-OPS-014<small>Windows 11</small><em></em></span>
+                        <span class="it-row" style="--i:1"><svg viewBox="0 0 24 24"><path d="M8 3h8v18H8zM11 18h2"/></svg>PHONE-SALES-07<small>iOS</small><em></em></span>
+                        <span class="it-row" style="--i:2"><svg viewBox="0 0 24 24"><path d="M4 6h16v10H4zM2 19h20"/></svg>LAPTOP-FIN-003<small>Windows 11</small><em></em></span>
+                        <span class="it-row" style="--i:3"><svg viewBox="0 0 24 24"><path d="M8 3h8v18H8zM11 18h2"/></svg>PHONE-FIELD-12<small>Android</small><em></em></span>
+                    </div>
+                </div>
+                <div class="ticket">
+                    <p class="ticket-no">N&deg; 05</p>
+                    <h2 class="ticket-title" id="c5-title">Endpoint management</h2>
+                    <dl class="ticket-rows">
+                        <div><dt>Enrols</dt><dd>Laptops &amp; phones</dd></div>
+                        <div><dt>Deploys</dt><dd>Business apps</dd></div>
+                        <div><dt>Enforces</dt><dd>Configuration policies</dd></div>
+                    </dl>
+                    <div class="ticket-icons"><img src="assets/imgs/freelancer/skills/intune.svg" alt="Microsoft Intune"></div>
+                </div>
+            </article>
+
+            <!-- 06 Azure & PowerShell -->
+            <article class="case" data-case aria-labelledby="c6-title">
+                <div class="case-copy">
+                    <p class="case-key">// azure-powershell</p>
+                    <p class="case-desc">&mdash; Azure resources set up properly, and PowerShell scripts that take over administration, reporting and recurring tasks.</p>
+                </div>
+                <div class="win win-term">
+                    <div class="win-bar"><i></i><i></i><i></i><img src="assets/imgs/freelancer/skills/vector/powershell.svg" alt=""><span>PowerShell 7 &middot; weekly-report.ps1</span></div>
+                    <div class="win-body ill-term" aria-hidden="true">
+                        <pre class="term"><span class="t-p">PS&gt;</span> Connect-MgGraph -Scopes User.Read.All
+<span class="t-o">Welcome to Microsoft Graph!</span>
+<span class="t-p">PS&gt;</span> $users = Get-MgUser -All
+<span class="t-p">PS&gt;</span> $users | ? { -not $_.AccountEnabled } |
+     Export-Csv .\disabled.csv
+<span class="t-ok">&#10003; Report written: disabled.csv</span>
+<span class="t-p">PS&gt;</span> Register-AzAutomationScheduledRunbook `
+     -Name Weekly-Report -Schedule Mon-0800
+<span class="t-ok">&#10003; Runbook scheduled</span></pre>
+                        <div class="az-card">
+                            <p class="az-h"><img src="assets/imgs/freelancer/skills/vector/azure.svg" alt="">Azure Automation</p>
+                            <span class="az-row"><small>Runbook</small>Weekly-Report</span>
+                            <span class="az-row"><small>Schedule</small>Mondays 08:00</span>
+                            <span class="az-row"><small>Status</small><em>Published</em></span>
+                            <p class="az-sub">Recent runs</p>
+                            <div class="az-runs"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="ticket">
+                    <p class="ticket-no">N&deg; 06</p>
+                    <h2 class="ticket-title" id="c6-title">Azure &amp; PowerShell</h2>
+                    <dl class="ticket-rows">
+                        <div><dt>Cloud</dt><dd>Microsoft Azure</dd></div>
+                        <div><dt>Scripts</dt><dd>PowerShell</dd></div>
+                        <div><dt>Automates</dt><dd>Routine reports</dd></div>
+                    </dl>
+                    <div class="ticket-icons"><img src="assets/imgs/freelancer/skills/vector/azure.svg" alt="Azure"><img src="assets/imgs/freelancer/skills/vector/powershell.svg" alt="PowerShell"></div>
+                </div>
+            </article>
+
+            <!-- 07 Purview -->
+            <article class="case" data-case aria-labelledby="c7-title">
+                <div class="case-copy">
+                    <p class="case-key">// purview</p>
+                    <p class="case-desc">&mdash; Business information organised and protected with Microsoft Purview: information classification and data protection policies.</p>
+                </div>
+                <div class="win">
+                    <div class="win-bar"><i></i><i></i><i></i><img src="assets/imgs/freelancer/skills/purview.svg" alt=""><span>Purview &middot; information protection</span></div>
+                    <div class="win-body ill-purview" aria-hidden="true">
+                        <div class="pv-list">
+                            <p class="pv-h"><strong>Content explorer</strong><span>Finance site</span></p>
+                            <span class="scan"></span>
+                            <span class="pv-file" style="--i:0"><i class="x">X</i>Budget-2026.xlsx<em class="lb-red">Confidential</em></span>
+                            <span class="pv-file" style="--i:1"><i class="w">W</i>Supplier-contract.docx<em class="lb-red">Highly confidential</em></span>
+                            <span class="pv-file" style="--i:2"><i class="p">P</i>Onboarding-guide.pptx<em class="lb-ok">General</em></span>
+                            <span class="pv-file" style="--i:3"><i class="w">W</i>HR-salaries.docx<em class="lb-red">Confidential</em></span>
+                        </div>
+                        <div class="pv-side">
+                            <p class="pv-h"><strong>Labels</strong></p>
+                            <span class="pv-leg"><i class="r"></i>Highly confidential</span>
+                            <span class="pv-leg"><i class="o"></i>Confidential</span>
+                            <span class="pv-leg"><i class="g"></i>General</span>
+                            <span class="pv-toast"><b>Policy tip</b>This file can&rsquo;t be shared outside the company.</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="ticket">
+                    <p class="ticket-no">N&deg; 07</p>
+                    <h2 class="ticket-title" id="c7-title">Data governance</h2>
+                    <dl class="ticket-rows">
+                        <div><dt>Tool</dt><dd>Microsoft Purview</dd></div>
+                        <div><dt>Classifies</dt><dd>Business information</dd></div>
+                        <div><dt>Protects</dt><dd>Data protection policies</dd></div>
+                    </dl>
+                    <div class="ticket-icons"><img src="assets/imgs/freelancer/skills/purview.svg" alt="Microsoft Purview"></div>
+                </div>
+            </article>
+
+            <!-- 08 Daxium-Air -->
+            <article class="case" data-case aria-labelledby="c8-title">
+                <div class="case-copy">
+                    <p class="case-key">// daxium-air</p>
+                    <p class="case-desc">&mdash; Low-code business apps, digital forms and back-office workflows that help teams capture and manage their operational data.</p>
+                </div>
+                <div class="win">
+                    <div class="win-bar"><i></i><i></i><i></i><img src="assets/imgs/freelancer/skills/normalized/daxium.svg" alt=""><span>Daxium-Air &middot; site inspection</span></div>
+                    <div class="win-body ill-dax" aria-hidden="true">
+                        <div class="phone">
+                            <span class="pf-notch"></span>
+                            <p class="ph-h">Site inspection</p>
+                            <span class="ph-field"><small>Site</small>Warehouse B</span>
+                            <span class="ph-check" style="--i:0"><i></i>Fire exits clear</span>
+                            <span class="ph-check" style="--i:1"><i></i>Equipment checked</span>
+                            <span class="ph-check" style="--i:2"><i></i>Photos attached</span>
+                            <span class="ph-photos"><i></i><i></i><i></i></span>
+                            <svg class="ph-sign" viewBox="0 0 160 40"><path d="M6 30c14-22 22-24 24-10s8 14 16-2 14-16 16 0 10 12 20-6 18-8 22 6 14 10 28-4"/></svg>
+                        </div>
+                        <span class="dax-sync"><i></i><i></i><i></i></span>
+                        <div class="dax-table">
+                            <p class="dax-h"><strong>Inspections</strong><span>Back office</span></p>
+                            <span class="dax-cols"><span>Site</span><span>Inspector</span><span>Status</span></span>
+                            <span class="dax-row dax-new">Warehouse B<small>Field team</small><em>Synced</em></span>
+                            <span class="dax-row">Head office<small>Field team</small><em>Done</em></span>
+                            <span class="dax-row">Depot north<small>Field team</small><em>Done</em></span>
+                            <span class="dax-row">Store 12<small>Field team</small><em class="due">Due</em></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="ticket">
+                    <p class="ticket-no">N&deg; 08</p>
+                    <h2 class="ticket-title" id="c8-title">Daxium-Air apps</h2>
+                    <dl class="ticket-rows">
+                        <div><dt>Builds</dt><dd>Low-code apps</dd></div>
+                        <div><dt>Captures</dt><dd>Digital forms</dd></div>
+                        <div><dt>Runs</dt><dd>Back-office workflows</dd></div>
+                    </dl>
+                    <div class="ticket-icons"><img src="assets/imgs/freelancer/skills/normalized/daxium.svg" alt="Daxium-Air"></div>
+                </div>
+            </article>
+        </div>
+
+        <div class="case-nav">
+            <p class="case-count"><span data-count>01</span> / 08</p>
+            <div class="case-btns">
+                <button class="round" type="button" data-prev aria-label="Previous service"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></button>
+                <button class="round" type="button" data-next aria-label="Next service"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+            </div>
+            <ol class="case-dots" aria-label="Services">
+                <li><button type="button" data-go="0" aria-label="Full stack apps"></button></li>
+                <li><button type="button" data-go="1" aria-label="Power Platform"></button></li>
+                <li><button type="button" data-go="2" aria-label="SharePoint and SPFx"></button></li>
+                <li><button type="button" data-go="3" aria-label="Microsoft 365 admin"></button></li>
+                <li><button type="button" data-go="4" aria-label="Endpoint management"></button></li>
+                <li><button type="button" data-go="5" aria-label="Azure and PowerShell"></button></li>
+                <li><button type="button" data-go="6" aria-label="Data governance"></button></li>
+                <li><button type="button" data-go="7" aria-label="Daxium-Air apps"></button></li>
+            </ol>
+        </div>
+        <a class="case-exit" href="#services" data-release><span data-exit-label>scroll for the next service</span> <span aria-hidden="true">&darr;</span></a>
+        <p class="sr-only" aria-live="polite" data-live></p>
+    </section>
+</div>
+
+<main id="main" tabindex="-1">
+    <!-- ============ Services index ============ -->
+    <section id="services" class="sec sec-services" aria-labelledby="services-heading">
+        <div class="wrap">
+            <div class="sec-head">
+                <h2 id="services-heading" class="h2">Eight services, one developer</h2>
+                <p class="lede">Custom apps on one side, the Microsoft workplace on the other. Most projects need a bit of both, and I handle both.</p>
+            </div>
+            <ol class="svc-list">
+                <li class="svc"><span class="svc-no">01</span><img src="assets/imgs/freelancer/skills/vector/react.svg" alt="" width="36" height="36"><div><h3>Full stack apps</h3><p>Web, mobile and desktop apps in Laravel, React, Angular, C# and Flutter.</p></div><button class="svc-go" type="button" data-open="0">See it on screen</button></li>
+                <li class="svc"><span class="svc-no">02</span><img src="assets/imgs/freelancer/skills/vector/powerautomate.svg" alt="" width="36" height="36"><div><h3>Power Platform</h3><p>Power Apps, Power Automate flows and Power BI dashboards.</p></div><button class="svc-go" type="button" data-open="1">See it on screen</button></li>
+                <li class="svc"><span class="svc-no">03</span><img src="assets/imgs/freelancer/skills/vector/sharepoint.svg" alt="" width="36" height="36"><div><h3>SharePoint &amp; SPFx</h3><p>Team sites, document libraries and custom web parts.</p></div><button class="svc-go" type="button" data-open="2">See it on screen</button></li>
+                <li class="svc"><span class="svc-no">04</span><img src="assets/imgs/freelancer/skills/office365.svg" alt="" width="36" height="36"><div><h3>Microsoft 365 admin</h3><p>Users, licenses, service configuration and daily support.</p></div><button class="svc-go" type="button" data-open="3">See it on screen</button></li>
+                <li class="svc"><span class="svc-no">05</span><img src="assets/imgs/freelancer/skills/intune.svg" alt="" width="36" height="36"><div><h3>Endpoint management</h3><p>Device enrollment, app deployment and Intune policies.</p></div><button class="svc-go" type="button" data-open="4">See it on screen</button></li>
+                <li class="svc"><span class="svc-no">06</span><img src="assets/imgs/freelancer/skills/vector/azure.svg" alt="" width="36" height="36"><div><h3>Azure &amp; PowerShell</h3><p>Azure resources and scripts for reports and recurring tasks.</p></div><button class="svc-go" type="button" data-open="5">See it on screen</button></li>
+                <li class="svc"><span class="svc-no">07</span><img src="assets/imgs/freelancer/skills/purview.svg" alt="" width="36" height="36"><div><h3>Data governance</h3><p>Classification and data protection with Microsoft Purview.</p></div><button class="svc-go" type="button" data-open="6">See it on screen</button></li>
+                <li class="svc"><span class="svc-no">08</span><img src="assets/imgs/freelancer/skills/normalized/daxium.svg" alt="" width="36" height="36"><div><h3>Daxium-Air apps</h3><p>Low-code apps, digital forms and back-office workflows.</p></div><button class="svc-go" type="button" data-open="7">See it on screen</button></li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- ============ Experience ============ -->
+    <section id="experience" class="sec sec-exp" aria-labelledby="exp-heading">
+        <div class="wrap exp-grid">
+            <div class="exp-main">
+                <p class="eyebrow">Experience</p>
+                <h2 id="exp-heading" class="h2">Four roles since 2020</h2>
+                <dl class="stats">
+                    <div><dt>Years building</dt><dd>5+</dd></div>
+                    <div><dt>Clients</dt><dd>24</dd></div>
+                    <div><dt>Client rating</dt><dd>4.9<span aria-hidden="true">&#9733;</span></dd></div>
+                </dl>
+                <ol class="roles">
+                    <li><span class="role-yr">2023</span><div><h3>BMR</h3><p>Full Stack Developer</p></div><p class="role-meta"><time datetime="2023-03">Mar 2023</time> &ndash; <time datetime="2025-02">Feb 2025</time><br>Casablanca</p></li>
+                    <li><span class="role-yr">2022</span><div><h3>BRAMS</h3><p>Full Stack Developer</p></div><p class="role-meta"><time datetime="2022-07">Jul 2022</time> &ndash; <time datetime="2022-12">Dec 2022</time><br>Casablanca</p></li>
+                    <li><span class="role-yr">2021</span><div><h3>Air Force Royal EFSNO</h3><p>Programmer</p></div><p class="role-meta"><time datetime="2021-06">Jun 2021</time> &ndash; <time datetime="2022-04">Apr 2022</time><br>Marrakech</p></li>
+                    <li><span class="role-yr">2020</span><div><h3>ArchiZen Capital</h3><p>Full Stack Developer</p></div><p class="role-meta"><time datetime="2020-10">Oct 2020</time> &ndash; <time datetime="2021-05">May 2021</time><br>Casablanca</p></li>
                 </ol>
             </div>
-        </section>
-
-        <!-- ============ Services ============ -->
-        <section id="services" class="section" aria-labelledby="services-heading">
-            <div class="container">
-                <div class="section-head reveal">
-                    <div>
-                        <p class="eyebrow">What I can help you build</p>
-                        <h2 id="services-heading" class="display">Digital solutions.<br><span class="muted">Built for your business.</span></h2>
-                    </div>
-                    <p class="section-intro">From custom applications to your Microsoft ecosystem, I connect development, automation, and administration to make everyday work simpler.</p>
-                </div>
-
-                <div class="services-grid">
-                    <article class="card3d service-card is-featured reveal">
-                        <div class="card3d-inner">
-                            <div class="service-top"><span class="service-icon"><img src="assets/imgs/freelancer/skills/vector/react.svg" alt="" loading="lazy"></span><span class="mono service-num">01</span></div>
-                            <p class="service-cat mono">Applications</p>
-                            <h3>Full Stack Development</h3>
-                            <p class="service-desc">From a first idea to a working product. Custom web, mobile, and desktop applications built around the way you work.</p>
-                            <ul class="tags" aria-label="Technologies and expertise"><li>React &amp; Angular</li><li>Laravel</li><li>C# / .NET</li><li>Flutter</li></ul>
-                            <a class="link-arrow" href="#contact" aria-label="Discuss Full Stack Development">Discuss your project <span aria-hidden="true">&#8599;</span></a>
-                        </div>
-                        <span class="card3d-glare" aria-hidden="true"></span>
-                    </article>
-                    <article class="card3d service-card is-featured reveal">
-                        <div class="card3d-inner">
-                            <div class="service-top"><span class="service-icon"><img src="assets/imgs/freelancer/skills/vector/powerautomate.svg" alt="" loading="lazy"></span><span class="mono service-num">02</span></div>
-                            <p class="service-cat mono">Business automation</p>
-                            <h3>Power Platform &amp; Automation</h3>
-                            <p class="service-desc">Replace repetitive tasks with connected workflows, build practical business apps, and turn your data into clear Power BI dashboards.</p>
-                            <ul class="tags" aria-label="Technologies and expertise"><li>Power Apps</li><li>Power Automate</li><li>Power BI</li></ul>
-                            <a class="link-arrow" href="#contact" aria-label="Discuss Power Platform &amp; Automation">Discuss your project <span aria-hidden="true">&#8599;</span></a>
-                        </div>
-                        <span class="card3d-glare" aria-hidden="true"></span>
-                    </article>
-                    <article class="card3d service-card reveal">
-                        <div class="card3d-inner">
-                            <div class="service-top"><span class="service-icon"><img src="assets/imgs/freelancer/skills/spfx.svg" alt="" loading="lazy"></span><span class="mono service-num">03</span></div>
-                            <p class="service-cat mono">Collaboration</p>
-                            <h3>SharePoint &amp; SPFx</h3>
-                            <p class="service-desc">Create team sites, organize documents, and extend SharePoint with custom web parts that connect people to the tools they need.</p>
-                            <ul class="tags" aria-label="Technologies and expertise"><li>SharePoint</li><li>SPFx</li></ul>
-                            <a class="link-arrow" href="#contact" aria-label="Discuss SharePoint &amp; SPFx">Discuss your project <span aria-hidden="true">&#8599;</span></a>
-                        </div>
-                        <span class="card3d-glare" aria-hidden="true"></span>
-                    </article>
-                    <article class="card3d service-card reveal">
-                        <div class="card3d-inner">
-                            <div class="service-top"><span class="service-icon"><img src="assets/imgs/freelancer/skills/office365.svg" alt="" loading="lazy"></span><span class="mono service-num">04</span></div>
-                            <p class="service-cat mono">Digital workplace</p>
-                            <h3>Microsoft 365 Administration</h3>
-                            <p class="service-desc">Keep your workspace organized with user and license administration, service configuration, and day-to-day Microsoft 365 support.</p>
-                            <ul class="tags" aria-label="Technologies and expertise"><li>Office 365</li><li>User administration</li></ul>
-                            <a class="link-arrow" href="#contact" aria-label="Discuss Microsoft 365 Administration">Discuss your project <span aria-hidden="true">&#8599;</span></a>
-                        </div>
-                        <span class="card3d-glare" aria-hidden="true"></span>
-                    </article>
-                    <article class="card3d service-card reveal">
-                        <div class="card3d-inner">
-                            <div class="service-top"><span class="service-icon"><img src="assets/imgs/freelancer/skills/intune.svg" alt="" loading="lazy"></span><span class="mono service-num">05</span></div>
-                            <p class="service-cat mono">Devices &amp; apps</p>
-                            <h3>Endpoint Management</h3>
-                            <p class="service-desc">Manage device enrollment, application deployment, and configuration policies through Microsoft Intune.</p>
-                            <ul class="tags" aria-label="Technologies and expertise"><li>Microsoft Intune</li><li>Device policies</li></ul>
-                            <a class="link-arrow" href="#contact" aria-label="Discuss Endpoint Management">Discuss your project <span aria-hidden="true">&#8599;</span></a>
-                        </div>
-                        <span class="card3d-glare" aria-hidden="true"></span>
-                    </article>
-                    <article class="card3d service-card reveal">
-                        <div class="card3d-inner">
-                            <div class="service-top"><span class="service-icon"><img src="assets/imgs/freelancer/skills/vector/azure.svg" alt="" loading="lazy"></span><span class="mono service-num">06</span></div>
-                            <p class="service-cat mono">Cloud &amp; scripting</p>
-                            <h3>Azure &amp; PowerShell</h3>
-                            <p class="service-desc">Configure Azure resources and use PowerShell scripts to automate administration, reporting, and recurring operational tasks.</p>
-                            <ul class="tags" aria-label="Technologies and expertise"><li>Microsoft Azure</li><li>PowerShell</li></ul>
-                            <a class="link-arrow" href="#contact" aria-label="Discuss Azure &amp; PowerShell">Discuss your project <span aria-hidden="true">&#8599;</span></a>
-                        </div>
-                        <span class="card3d-glare" aria-hidden="true"></span>
-                    </article>
-                    <article class="card3d service-card is-wide reveal">
-                        <div class="card3d-inner">
-                            <div class="service-top"><span class="service-icon"><img src="assets/imgs/freelancer/skills/purview.svg" alt="" loading="lazy"></span><span class="mono service-num">07</span></div>
-                            <p class="service-cat mono">Information governance</p>
-                            <h3>Data Governance &amp; Protection</h3>
-                            <p class="service-desc">Organize and protect business information with Microsoft Purview, including information classification and data protection policies.</p>
-                            <ul class="tags" aria-label="Technologies and expertise"><li>Microsoft Purview</li><li>Information protection</li></ul>
-                            <a class="link-arrow" href="#contact" aria-label="Discuss Data Governance &amp; Protection">Discuss your project <span aria-hidden="true">&#8599;</span></a>
-                        </div>
-                        <span class="card3d-glare" aria-hidden="true"></span>
-                    </article>
-                    <article class="card3d service-card is-wide reveal">
-                        <div class="card3d-inner">
-                            <div class="service-top"><span class="service-icon"><img src="assets/imgs/freelancer/skills/normalized/daxium.svg" alt="" loading="lazy"></span><span class="mono service-num">08</span></div>
-                            <p class="service-cat mono">Business tools</p>
-                            <h3>Daxium-Air Solutions</h3>
-                            <p class="service-desc">Build low-code business apps, digital forms, and back-office workflows that help teams capture and manage their operational data.</p>
-                            <ul class="tags" aria-label="Technologies and expertise"><li>Daxium-Air</li><li>Low-code apps</li></ul>
-                            <a class="link-arrow" href="#contact" aria-label="Discuss Daxium-Air Solutions">Discuss your project <span aria-hidden="true">&#8599;</span></a>
-                        </div>
-                        <span class="card3d-glare" aria-hidden="true"></span>
-                    </article>
-                </div>
-
-                <div class="cta-band reveal">
-                    <div>
-                        <p class="eyebrow">Let&rsquo;s find the right approach</p>
-                        <h3>One project. A connected set of skills.</h3>
-                        <p>Tell me what you want to improve, build, or automate.</p>
-                    </div>
-                    <a href="#contact" class="btn btn-primary">Let&rsquo;s talk about it <span aria-hidden="true">&#8599;</span></a>
-                </div>
+            <div class="toolkit">
+                <h3 class="h3">17 tools I work with</h3>
+                <ul class="tools">
+                    <li><img src="assets/imgs/freelancer/skills/vector/laravel.svg" alt="" loading="lazy">Laravel</li>
+                    <li><img src="assets/imgs/freelancer/skills/vector/react.svg" alt="" loading="lazy">React</li>
+                    <li><img src="assets/imgs/freelancer/skills/vector/angular.svg" alt="" loading="lazy">Angular</li>
+                    <li><img src="assets/imgs/freelancer/skills/vector/vue.svg" alt="" loading="lazy">Vue.js</li>
+                    <li><img src="assets/imgs/freelancer/skills/vector/csharp.svg" alt="" loading="lazy">C# / .NET</li>
+                    <li><img src="assets/imgs/freelancer/skills/vector/flutter.svg" alt="" loading="lazy">Flutter</li>
+                    <li><img src="assets/imgs/freelancer/skills/vector/sharepoint.svg" alt="" loading="lazy">SharePoint</li>
+                    <li><img src="assets/imgs/freelancer/skills/spfx.svg" alt="" loading="lazy">SPFx</li>
+                    <li><img src="assets/imgs/freelancer/skills/vector/powerapps.svg" alt="" loading="lazy">Power Apps</li>
+                    <li><img src="assets/imgs/freelancer/skills/vector/powerautomate.svg" alt="" loading="lazy">Power Automate</li>
+                    <li><img src="assets/imgs/freelancer/skills/vector/powerbi.svg" alt="" loading="lazy">Power BI</li>
+                    <li><img src="assets/imgs/freelancer/skills/office365.svg" alt="" loading="lazy">Office 365 Admin</li>
+                    <li><img src="assets/imgs/freelancer/skills/intune.svg" alt="" loading="lazy">Intune</li>
+                    <li><img src="assets/imgs/freelancer/skills/purview.svg" alt="" loading="lazy">Purview</li>
+                    <li><img src="assets/imgs/freelancer/skills/vector/azure.svg" alt="" loading="lazy">Azure</li>
+                    <li><img src="assets/imgs/freelancer/skills/vector/powershell.svg" alt="" loading="lazy">PowerShell</li>
+                    <li><img src="assets/imgs/freelancer/skills/normalized/daxium.svg" alt="" loading="lazy">Daxium-Air</li>
+                </ul>
             </div>
-        </section>
-
-        <!-- ============ Skills & Experience ============ -->
-        <section id="experience" class="section section-alt" aria-labelledby="toolkit-heading">
-            <div class="container exp-layout">
-                <div class="toolkit">
-                    <div class="reveal">
-                        <p class="eyebrow">Skills &amp; experience</p>
-                        <h2 id="toolkit-heading" class="display">My toolkit</h2>
-                    </div>
-                    <ul class="skills-grid" aria-label="Technologies">
-                        <li class="skill reveal"><span class="skill-icon"><img src="assets/imgs/freelancer/skills/vector/laravel.svg" alt="" loading="lazy"></span><span>Laravel</span></li>
-                        <li class="skill reveal"><span class="skill-icon"><img src="assets/imgs/freelancer/skills/vector/react.svg" alt="" loading="lazy"></span><span>React</span></li>
-                        <li class="skill reveal"><span class="skill-icon"><img src="assets/imgs/freelancer/skills/vector/angular.svg" alt="" loading="lazy"></span><span>Angular</span></li>
-                        <li class="skill reveal"><span class="skill-icon"><img src="assets/imgs/freelancer/skills/vector/vue.svg" alt="" loading="lazy"></span><span>Vue.js</span></li>
-                        <li class="skill reveal"><span class="skill-icon"><img src="assets/imgs/freelancer/skills/vector/csharp.svg" alt="" loading="lazy"></span><span>C# / .NET</span></li>
-                        <li class="skill reveal"><span class="skill-icon"><img src="assets/imgs/freelancer/skills/vector/flutter.svg" alt="" loading="lazy"></span><span>Flutter</span></li>
-                        <li class="skill reveal"><span class="skill-icon"><img src="assets/imgs/freelancer/skills/vector/sharepoint.svg" alt="" loading="lazy"></span><span>SharePoint</span></li>
-                        <li class="skill reveal"><span class="skill-icon"><img src="assets/imgs/freelancer/skills/normalized/daxium.svg" alt="" loading="lazy"></span><span>Daxium-Air</span></li>
-                        <li class="skill reveal"><span class="skill-icon"><img src="assets/imgs/freelancer/skills/vector/powerapps.svg" alt="" loading="lazy"></span><span>Power Apps</span></li>
-                        <li class="skill reveal"><span class="skill-icon"><img src="assets/imgs/freelancer/skills/vector/powerbi.svg" alt="" loading="lazy"></span><span>Power BI</span></li>
-                        <li class="skill reveal"><span class="skill-icon"><img src="assets/imgs/freelancer/skills/vector/powerautomate.svg" alt="" loading="lazy"></span><span>Power Automate</span></li>
-                        <li class="skill reveal"><span class="skill-icon"><img src="assets/imgs/freelancer/skills/intune.svg" alt="" loading="lazy"></span><span>Microsoft Intune</span></li>
-                        <li class="skill reveal"><span class="skill-icon"><img src="assets/imgs/freelancer/skills/purview.svg" alt="" loading="lazy"></span><span>Microsoft Purview</span></li>
-                        <li class="skill reveal"><span class="skill-icon"><img src="assets/imgs/freelancer/skills/spfx.svg" alt="" loading="lazy"></span><span>SPFx</span></li>
-                        <li class="skill reveal"><span class="skill-icon"><img src="assets/imgs/freelancer/skills/office365.svg" alt="" loading="lazy"></span><span>Office 365 Admin</span></li>
-                        <li class="skill reveal"><span class="skill-icon"><img src="assets/imgs/freelancer/skills/vector/azure.svg" alt="" loading="lazy"></span><span>Microsoft Azure</span></li>
-                        <li class="skill reveal"><span class="skill-icon"><img src="assets/imgs/freelancer/skills/vector/powershell.svg" alt="" loading="lazy"></span><span>PowerShell Scripting</span></li>
-                    </ul>
-                </div>
-
-                <div class="roadmap" aria-labelledby="roadmap-heading">
-                    <div class="reveal">
-                        <p class="eyebrow">My career journey</p>
-                        <h2 id="roadmap-heading" class="display">The road so far<span class="text-gradient">.</span></h2>
-                        <p class="section-intro">Different teams. New challenges. A journey of building and learning.</p>
-                        <p class="roadmap-legend mono"><span>2020 &rarr; 2025</span><span>04 career milestones</span></p>
-                    </div>
-                    <ol class="timeline" data-timeline>
-                        <li class="timeline-stop reveal">
-                            <span class="timeline-node mono" aria-hidden="true">01</span>
-                            <article class="timeline-card">
-                                <div class="timeline-top mono"><span>The start</span><span aria-hidden="true">2020</span></div>
-                                <h3>ArchiZen Capital</h3><p class="timeline-role">Full Stack Developer</p>
-                                <p class="timeline-meta"><time datetime="2020-10">Oct 2020</time> &ndash; <time datetime="2021-05">May 2021</time> &middot; Casablanca, Morocco</p>
-                            </article>
-                        </li>
-                        <li class="timeline-stop reveal">
-                            <span class="timeline-node mono" aria-hidden="true">02</span>
-                            <article class="timeline-card">
-                                <div class="timeline-top mono"><span>Next chapter</span><span aria-hidden="true">2021</span></div>
-                                <h3>AIR FORCE ROYAL EFSNO</h3><p class="timeline-role">Programmer</p>
-                                <p class="timeline-meta"><time datetime="2021-06">Jun 2021</time> &ndash; <time datetime="2022-04">Apr 2022</time> &middot; Marrakech, Morocco</p>
-                            </article>
-                        </li>
-                        <li class="timeline-stop reveal">
-                            <span class="timeline-node mono" aria-hidden="true">03</span>
-                            <article class="timeline-card">
-                                <div class="timeline-top mono"><span>Moving forward</span><span aria-hidden="true">2022</span></div>
-                                <h3>BRAMS</h3><p class="timeline-role">Full Stack Developer</p>
-                                <p class="timeline-meta"><time datetime="2022-07">Jul 2022</time> &ndash; <time datetime="2022-12">Dec 2022</time> &middot; Casablanca, Morocco</p>
-                            </article>
-                        </li>
-                        <li class="timeline-stop reveal">
-                            <span class="timeline-node mono" aria-hidden="true">04</span>
-                            <article class="timeline-card">
-                                <div class="timeline-top mono"><span>Latest listed role</span><span aria-hidden="true">2023</span></div>
-                                <h3>BMR</h3><p class="timeline-role">Full Stack Developer</p>
-                                <p class="timeline-meta"><time datetime="2023-03">Mar 2023</time> &ndash; <time datetime="2025-02">Feb 2025</time> &middot; Casablanca, Morocco</p>
-                            </article>
-                        </li>
-                    </ol>
-                    <a class="timeline-next reveal" href="#contact"><span class="mono">The next chapter</span> Let&rsquo;s build it together <span aria-hidden="true">&rarr;</span></a>
-                </div>
-            </div>
-        </section>
-
-        <!-- ============ Certifications ============ -->
-        <section id="certifications" class="section" aria-labelledby="certifications-heading">
-            <div class="container">
-                <div class="section-head reveal">
-                    <div>
-                        <p class="eyebrow">Learning &amp; credentials</p>
-                        <h2 id="certifications-heading" class="display">Certified to keep building.</h2>
-                    </div>
-                    <p class="section-intro">Microsoft Power Platform certifications and OpenAI technical learning.</p>
-                </div>
-                <div class="cert-grid">
-                    <article class="card3d cert-card reveal">
-                        <div class="card3d-inner">
-                            <div class="cert-issuer"><img src="assets/imgs/certifications/microsoft.svg" alt="" width="28" height="28">Microsoft</div>
-                            <span class="cert-code">PL-900</span>
-                            <h3>Power Platform Fundamentals</h3>
-                            <p class="mono">Microsoft Certified</p>
-                        </div>
-                        <span class="card3d-glare" aria-hidden="true"></span>
-                    </article>
-                    <article class="card3d cert-card reveal">
-                        <div class="card3d-inner">
-                            <div class="cert-issuer"><img src="assets/imgs/certifications/microsoft.svg" alt="" width="28" height="28">Microsoft</div>
-                            <span class="cert-code">PL-400</span>
-                            <h3>Power Platform Developer Associate</h3>
-                            <p class="mono">Microsoft Certified</p>
-                        </div>
-                        <span class="card3d-glare" aria-hidden="true"></span>
-                    </article>
-                    <article class="card3d cert-card is-ai reveal">
-                        <div class="card3d-inner">
-                            <div class="cert-issuer"><img class="invert" src="assets/imgs/certifications/openai.svg" alt="" width="28" height="28">OpenAI</div>
-                            <span class="cert-code">Technical</span>
-                            <h3>Technical Practitioner</h3>
-                            <p class="mono">Certificate</p>
-                        </div>
-                        <span class="card3d-glare" aria-hidden="true"></span>
-                    </article>
-                    <article class="card3d cert-card is-ai reveal">
-                        <div class="card3d-inner">
-                            <div class="cert-issuer"><img class="invert" src="assets/imgs/certifications/openai.svg" alt="" width="28" height="28">OpenAI</div>
-                            <span class="cert-code">Foundational</span>
-                            <h3>Foundational Knowledge</h3>
-                            <p class="mono">Certificate</p>
-                        </div>
-                        <span class="card3d-glare" aria-hidden="true"></span>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- ============ Testimonials ============ -->
-        <section id="testimonials" class="section section-alt" aria-labelledby="testimonials-heading">
-            <div class="container">
-                <div class="section-head reveal">
-                    <div>
-                        <p class="eyebrow">What clients and colleagues say</p>
-                        <h2 id="testimonials-heading" class="display">Testimonials</h2>
-                    </div>
-                    <div class="carousel-controls">
-                        <button type="button" class="icon-btn" data-carousel-prev aria-label="Previous testimonial"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m7-7-7 7 7 7"/></svg></button>
-                        <button type="button" class="icon-btn" data-carousel-next aria-label="Next testimonial"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button>
-                    </div>
-                </div>
-            </div>
-            <div class="carousel" data-carousel tabindex="0" role="region" aria-label="Client testimonials">
-                <figure class="testimonial">
-                    <div class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                    <blockquote>I&rsquo;m quite impressed with Souhail&rsquo;s ability to design websites! His creative approach and meticulous attention to detail made the process run smoothly. The finished product amazed our team and the end users alike, beyond our expectations. Because of Souhail&rsquo;s outstanding website creation work, I heartily recommend him.</blockquote>
-                    <figcaption><img src="assets/imgs/testim/can.png" alt="" width="48" height="48" loading="lazy"><span><strong>Codafrican (Client)</strong><span>CEO</span></span></figcaption>
-                </figure>
-                <figure class="testimonial">
-                    <div class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                    <blockquote>Souhail is a particularly exceptional teammate, bringing a great deal of enthusiasm and positivity to our group with his diligent work ethic. His outstanding technical talents along with his passion to projects always boost our work. Because of his teamwork skills and dedication to quality, Souhail is a valuable asset to any project strongly suggest him.</blockquote>
-                    <figcaption><img src="assets/imgs/testim/youssef.jpg" alt="" width="48" height="48" loading="lazy"><span><strong>Youssef Banani</strong><span>Full Stack Web Developer</span></span></figcaption>
-                </figure>
-                <figure class="testimonial">
-                    <div class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                    <blockquote>We collaborated on numerous projects, and without fail, Souhail consistently delivered on time. His exceptional listening skills and strong work ethic made every interaction productive and enjoyable. Souhail is a great developer, showcasing impressive skills that significantly contributed to the success of our projects. Working with him was a rewarding experience, and I highly value his dedication and expertise.</blockquote>
-                    <figcaption><img src="assets/imgs/testim/zira.jpg" alt="" width="48" height="48" loading="lazy"><span><strong>Zira Beauty Salon (Client)</strong><span>CEO</span></span></figcaption>
-                </figure>
-                <figure class="testimonial">
-                    <div class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                    <blockquote>Souhail played a pivotal role in our project, demonstrating a commitment to excellence that truly set him apart. His proficiency in web development exceeded our expectations, delivering a polished product well within the agreed-upon timeline. Souhail&rsquo;s open communication and adaptability to our evolving needs made the collaboration seamless and enjoyable. I highly recommend Souhail for his exceptional skills, professionalism, and dedication to ensuring client satisfaction.</blockquote>
-                    <figcaption><img src="assets/imgs/testim/amine.jpeg" alt="" width="48" height="48" loading="lazy"><span><strong>Amine Berrada (Client)</strong><span>CEO</span></span></figcaption>
-                </figure>
-            </div>
-        </section>
-
-        <!-- ============ Clients ============ -->
-        <section class="clients" aria-labelledby="clients-heading">
-            <div class="container">
-                <p class="eyebrow center">My clients</p>
-                <h2 id="clients-heading" class="clients-title">Companies I&rsquo;ve worked with</h2>
-            </div>
-            <div class="marquee-stage" aria-hidden="true">
-                <div class="marquee">
-                    <div class="marquee-track">
-                        <span><img src="assets/imgs/brands/normalized/b1.svg" alt=""></span>
-                        <span><img src="assets/imgs/brands/normalized/b2.svg" alt=""></span>
-                        <span><img src="assets/imgs/brands/normalized/b3.svg" alt=""></span>
-                        <span><img src="assets/imgs/brands/normalized/b4.svg" alt=""></span>
-                        <span><img src="assets/imgs/brands/normalized/b5.svg" alt=""></span>
-                        <span><img src="assets/imgs/brands/normalized/b6.svg" alt=""></span>
-                        <span><img src="assets/imgs/brands/normalized/b7.svg" alt=""></span>
-                        <span><img src="assets/imgs/brands/normalized/b8.svg" alt=""></span>
-                    </div>
-                    <div class="marquee-track">
-                        <span><img src="assets/imgs/brands/normalized/b1.svg" alt=""></span>
-                        <span><img src="assets/imgs/brands/normalized/b2.svg" alt=""></span>
-                        <span><img src="assets/imgs/brands/normalized/b3.svg" alt=""></span>
-                        <span><img src="assets/imgs/brands/normalized/b4.svg" alt=""></span>
-                        <span><img src="assets/imgs/brands/normalized/b5.svg" alt=""></span>
-                        <span><img src="assets/imgs/brands/normalized/b6.svg" alt=""></span>
-                        <span><img src="assets/imgs/brands/normalized/b7.svg" alt=""></span>
-                        <span><img src="assets/imgs/brands/normalized/b8.svg" alt=""></span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ============ Contact ============ -->
-        <section id="contact" class="section contact" aria-labelledby="contact-heading">
-            <div class="container contact-layout">
-                <div class="contact-copy reveal">
-                    <p class="eyebrow">Get in touch</p>
-                    <h2 id="contact-heading" class="display">Let&rsquo;s build<br><span class="text-gradient">something useful.</span></h2>
-                    <p class="section-intro">Have a project in mind or need help with your Microsoft environment? I&rsquo;d love to hear from you.</p>
-                    <a class="contact-email" href="mailto:souhailbourassi@gmail.com">souhailbourassi@gmail.com <span aria-hidden="true">&#8599;</span></a>
-                    <p class="contact-location mono">Casablanca, Morocco</p>
-                    <ul class="socials">
-                        <li><a href="https://www.facebook.com/souhail.brss" target="_blank" rel="noopener noreferrer">Facebook</a></li>
-                        <li><a href="https://www.linkedin.com/in/souhail-bourassi%F0%9F%A5%87-301463157/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-                        <li><a href="https://www.instagram.com/souhail_brs/?igshid=YTQwZjQ0NmI0OA%3D%3D" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-                    </ul>
-                </div>
-
-                <form class="contact-form reveal" action="https://getform.io/f/axozjrlb" method="POST">
-                    <h3>Tell me about your project</h3>
-                    <p class="form-intro">Start with a few details. Let&rsquo;s take it from there.</p>
-                    <div class="form-grid">
-                        <div class="field">
-                            <label for="form_name">Your name <span aria-hidden="true">*</span></label>
-                            <input id="form_name" type="text" name="name" placeholder="Jane Doe" required autocomplete="name">
-                        </div>
-                        <div class="field">
-                            <label for="form_email">Email address <span aria-hidden="true">*</span></label>
-                            <input id="form_email" type="email" name="email" placeholder="jane@company.com" required autocomplete="email" spellcheck="false">
-                        </div>
-                        <div class="field field-full">
-                            <label for="form_subject">Subject</label>
-                            <input id="form_subject" type="text" name="subject" placeholder="What can I help with?">
-                        </div>
-                        <div class="field field-full">
-                            <label for="form_message">Your message <span aria-hidden="true">*</span></label>
-                            <textarea id="form_message" name="message" placeholder="A few words about your project…" rows="5" required></textarea>
-                        </div>
-                    </div>
-                    <button type="submit" class="btn btn-primary btn-block">Send message <span aria-hidden="true">&#8599;</span></button>
-                </form>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="container footer-inner">
-            <p>&copy; <span data-year>2026</span> Souhail Bourassi</p>
-            <a href="#home">Back to top <span aria-hidden="true">&uarr;</span></a>
         </div>
-    </footer>
+    </section>
 
-    <script src="assets/js/site.js" defer></script>
-    <script type="module" src="assets/js/hero-scene.js"></script>
+    <!-- ============ Certifications ============ -->
+    <section id="certifications" class="sec sec-certs" aria-labelledby="certs-heading">
+        <div class="wrap">
+            <div class="sec-head">
+                <h2 id="certs-heading" class="h2">Microsoft and OpenAI certificates</h2>
+            </div>
+            <ul class="passes">
+                <li class="pass"><span class="pass-hole" aria-hidden="true"></span><p class="pass-issuer"><img src="assets/imgs/certifications/microsoft.svg" alt="" width="22" height="22">Microsoft Certified</p><p class="pass-code">PL-900</p><h3>Power Platform Fundamentals</h3></li>
+                <li class="pass"><span class="pass-hole" aria-hidden="true"></span><p class="pass-issuer"><img src="assets/imgs/certifications/microsoft.svg" alt="" width="22" height="22">Microsoft Certified</p><p class="pass-code">PL-400</p><h3>Power Platform Developer Associate</h3></li>
+                <li class="pass"><span class="pass-hole" aria-hidden="true"></span><p class="pass-issuer"><img class="logo-dark" src="assets/imgs/certifications/openai.svg" alt="" width="22" height="22">OpenAI certificate</p><p class="pass-code">Technical</p><h3>Technical Practitioner</h3></li>
+                <li class="pass"><span class="pass-hole" aria-hidden="true"></span><p class="pass-issuer"><img class="logo-dark" src="assets/imgs/certifications/openai.svg" alt="" width="22" height="22">OpenAI certificate</p><p class="pass-code">Foundational</p><h3>Foundational Knowledge</h3></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- ============ Testimonials ============ -->
+    <section id="testimonials" class="sec sec-quotes" aria-labelledby="quotes-heading">
+        <div class="wrap">
+            <div class="sec-head">
+                <h2 id="quotes-heading" class="h2">What clients and colleagues say</h2>
+            </div>
+            <div class="quotes">
+                <figure class="quote">
+                    <blockquote>I&rsquo;m quite impressed with Souhail&rsquo;s ability to design websites! His creative approach and meticulous attention to detail made the process run smoothly. The finished product amazed our team and the end users alike, beyond our expectations. Because of Souhail&rsquo;s outstanding website creation work, I heartily recommend him.</blockquote>
+                    <figcaption><img src="assets/imgs/testim/can.png" alt="" width="44" height="44" loading="lazy"><span><strong>Codafrican</strong> Client &middot; CEO</span></figcaption>
+                </figure>
+                <figure class="quote">
+                    <blockquote>Souhail is a particularly exceptional teammate, bringing a great deal of enthusiasm and positivity to our group with his diligent work ethic. His outstanding technical talents along with his passion to projects always boost our work. Because of his teamwork skills and dedication to quality, Souhail is a valuable asset to any project strongly suggest him.</blockquote>
+                    <figcaption><img src="assets/imgs/testim/youssef.jpg" alt="" width="44" height="44" loading="lazy"><span><strong>Youssef Banani</strong> Full Stack Web Developer</span></figcaption>
+                </figure>
+                <figure class="quote">
+                    <blockquote>We collaborated on numerous projects, and without fail, Souhail consistently delivered on time. His exceptional listening skills and strong work ethic made every interaction productive and enjoyable. Souhail is a great developer, showcasing impressive skills that significantly contributed to the success of our projects. Working with him was a rewarding experience, and I highly value his dedication and expertise.</blockquote>
+                    <figcaption><img src="assets/imgs/testim/zira.jpg" alt="" width="44" height="44" loading="lazy"><span><strong>Zira Beauty Salon</strong> Client &middot; CEO</span></figcaption>
+                </figure>
+                <figure class="quote">
+                    <blockquote>Souhail played a pivotal role in our project, demonstrating a commitment to excellence that truly set him apart. His proficiency in web development exceeded our expectations, delivering a polished product well within the agreed-upon timeline. Souhail&rsquo;s open communication and adaptability to our evolving needs made the collaboration seamless and enjoyable. I highly recommend Souhail for his exceptional skills, professionalism, and dedication to ensuring client satisfaction.</blockquote>
+                    <figcaption><img src="assets/imgs/testim/amine.jpeg" alt="" width="44" height="44" loading="lazy"><span><strong>Amine Berrada</strong> Client &middot; CEO</span></figcaption>
+                </figure>
+            </div>
+            <h3 class="h3 clients-h" id="clients-heading">Companies I&rsquo;ve worked with</h3>
+            <ul class="logos" aria-labelledby="clients-heading">
+                <li><img src="assets/imgs/brands/normalized/b1.svg" alt="CAN" loading="lazy"></li>
+                <li><img src="assets/imgs/brands/normalized/b2.svg" alt="BRAMS" loading="lazy"></li>
+                <li><img src="assets/imgs/brands/normalized/b3.svg" alt="Royal Moroccan Air Force" loading="lazy"></li>
+                <li><img src="assets/imgs/brands/normalized/b4.svg" alt="Le Blokk" loading="lazy"></li>
+                <li><img src="assets/imgs/brands/normalized/b5.svg" alt="BMR, Best Mobile Reports" loading="lazy"></li>
+                <li><img src="assets/imgs/brands/normalized/b6.svg" alt="Dalloga" loading="lazy"></li>
+                <li><img src="assets/imgs/brands/normalized/b7.svg" alt="Client logo" loading="lazy"></li>
+                <li><img src="assets/imgs/brands/normalized/b8.svg" alt="Portimao" loading="lazy"></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- ============ Contact ============ -->
+    <section id="contact" class="sec sec-contact" aria-labelledby="contact-heading">
+        <div class="wrap contact-grid">
+            <div class="contact-copy">
+                <p class="eyebrow">Contact</p>
+                <h2 id="contact-heading" class="h2 h2-xl">Tell me about your project</h2>
+                <p class="lede">A new app, a flow that saves a few hours a week, or help with your Microsoft&nbsp;365 setup. Write a few lines and I&rsquo;ll answer by email.</p>
+                <a class="mail" href="mailto:souhailbourassi@gmail.com">souhailbourassi@gmail.com</a>
+                <p class="where">Casablanca, Morocco</p>
+                <ul class="socials">
+                    <li><a href="https://www.linkedin.com/in/souhail-bourassi%F0%9F%A5%87-301463157/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                    <li><a href="https://www.instagram.com/souhail_brs/?igshid=YTQwZjQ0NmI0OA%3D%3D" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                    <li><a href="https://www.facebook.com/souhail.brss" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+                </ul>
+            </div>
+            <form class="form-ticket" action="https://getform.io/f/axozjrlb" method="POST">
+                <p class="ticket-no">Project request</p>
+                <div class="field">
+                    <label for="form_name">Your name</label>
+                    <input id="form_name" type="text" name="name" placeholder="Jane Doe…" required autocomplete="name">
+                </div>
+                <div class="field">
+                    <label for="form_email">Email address</label>
+                    <input id="form_email" type="email" name="email" placeholder="jane@company.com…" required autocomplete="email" spellcheck="false">
+                </div>
+                <div class="field">
+                    <label for="form_subject">Subject</label>
+                    <input id="form_subject" type="text" name="subject" placeholder="A Power Apps tool, an intranet…" autocomplete="off">
+                </div>
+                <div class="field">
+                    <label for="form_message">Your message</label>
+                    <textarea id="form_message" name="message" rows="4" placeholder="A few words about your project…" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Send the request</button>
+            </form>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="wrap footer-in">
+        <p class="footer-word" aria-hidden="true">BOURASSI</p>
+        <div class="footer-row">
+            <p>&copy; <span data-year>2026</span> Souhail Bourassi &middot; Casablanca</p>
+            <a href="#top" data-studio>Back to the start</a>
+        </div>
+    </div>
+</footer>
+
+<script src="assets/js/site.js" defer></script>
 </body>
 </html>

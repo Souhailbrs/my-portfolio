@@ -1,0 +1,27 @@
+[
+ {
+  "check": "heading-scale",
+  "target": "h2#services-heading",
+  "reason": "Poster-style Anton section headings are the brand look the user asked for; the hero title is carried by the aria-hidden BOURASSI wordmark, the h1 names the category"
+ },
+ {
+  "check": "tilt",
+  "target": "p.script",
+  "reason": "The handwritten script laid at an angle over the wordmark is a named element of the user's own hero brief"
+ },
+ {
+  "check": "cut-text",
+  "target": "span.strap",
+  "reason": "Decorative aria-hidden lanyard print; the repeating text is meant to run off the strap like a real printed lanyard"
+ },
+ {
+  "check": "contrast",
+  "target": "span.strap",
+  "reason": "Decorative aria-hidden lanyard print, not body text; the badge itself carries the readable name and details"
+ },
+ {
+  "check": "collide",
+  "target": "header.tags-nav",
+  "reason": "The user's brief places the white nav tags over the full-bleed hero photograph; they sit on the dark panel area, not on the face or copy"
+ }
+]
