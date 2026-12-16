@@ -6,45 +6,22 @@ const canvas = button.querySelector('canvas');
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 
 // Keep the wallpaper in place while the foreground gives way to the live OS.
-function wallpaper() {
+function wallpaper(photo) {
+    // Frame the portrait to the right of the greeting in the 16:10 display.
+    const width = photo.naturalWidth * .84;
+    const height = width / 1.6;
+    const top = (photo.naturalHeight - height) * .275;
     return paint(1920,1200, ctx => {
-        ctx.fillStyle = gradient(ctx, [180,1200,1100,-100], [[0,'#631009'],[.46,'#ee3107'],[.84,'#ff7627'],[1,'#ffac58']]);
-        ctx.fillRect(0,0,1920,1200);
-        function fold(path, coords, stops) {
-            ctx.fillStyle = gradient(ctx,coords,stops);
-            ctx.fill(new Path2D(path));
-        }
-        fold('M-10 60 C480 820 1110 340 1610 -25 H-10Z', [480,530,750,-50],
-            [[0,'#ffb35a'],[.2,'#ff802b'],[.61,'#ff470d'],[1,'#ea2407']]);
-        fold('M-10 240 C300 660 860 670 1460 65 C860 800 200 760 -10 500Z', [200,340,320,625],
-            [[0,'#ff672300'],[.65,'#ff4a00'],[1,'#d32004']]);
-        fold('M-10 815 C720 535 785 1160 1500 205 Q1650 10 1770 -20 H1940 V1220 H-10Z', [1290,133,1620,845],
-            [[0,'#9f1001'],[.3,'#ff3d0a'],[.5,'#ff7437'],[.73,'#ff3e04'],[1,'#bf1102']]);
-        fold('M-10 640 C380 745 870 1400 1540 384 Q1790 24 1950 105 V1230 H-10Z',[920,750,1120,1180],
-            [[0,'#8f0700'],[.24,'#df2403'],[.58,'#fe4508'],[1,'#ff8430']]);
-        fold('M-20 456 C430 520 510 1440 1550 700 Q1770 515 1940 500 V1220 H-20Z',[240,550,55,1000],
-            [[0,'#ffb36a'],[.2,'#ff8733'],[.57,'#ff4a0a'],[1,'#f32903']]);
-        fold('M-10 620 C690 1060 540 1370 1500 840 Q1840 644 1980 715 V1230 H-10Z',[1250,995,1370,1270],
-            [[0,'#ff6f24'],[.47,'#ff4710'],[1,'#f42307']]);
-        // Very fine grain prevents banding in the low-contrast areas.
-        const pixels = ctx.getImageData(0,0,1920,1200);
-        let seed = 231;
-        for (let i=0; i<pixels.data.length; i+=4) {
-            seed = (1664525 * seed + 1013904223) >>> 0;
-            const noise = (seed / 4294967296 - .5) * 9;
-            for (let c=0; c<3; c++) pixels.data[i+c] += noise;
-        }
-        ctx.putImageData(pixels,0,0);
-
+        ctx.drawImage(photo, 0, top, width, height, 0, 0, 1920, 1200);
     });
 }
 
 function desktop(icons) {
     return paint(1920,1200, ctx => {
         ctx.save();
-        ctx.translate(580,425);
+        ctx.translate(139,435);
         ctx.rotate(-.075);
-        ctx.scale(1.09,1.09);
+        ctx.scale(.85,.85);
         ctx.lineCap = ctx.lineJoin = 'round';
         ctx.strokeStyle = 'white';
         ctx.lineWidth = 26;
@@ -144,6 +121,8 @@ async function start() {
     light(3,1,-4,1.85,0xeaf2ff);
     light(-3,-1,-2,.8,0xffffff);
 
+    const photo = new Image();
+    photo.src = 'assets/imgs/hero/souhail-1800.webp';
     const icons = await Promise.all(['laravel','react','angular','vue','powerapps','powerautomate','sharepoint','azure','powershell'].map(async name => {
         const img = new Image(120,120);
         img.src = 'assets/imgs/freelancer/skills/vector/'+name+'.svg';
@@ -159,7 +138,8 @@ async function start() {
     const frame = shell(6,3.98,.15,[[-.09,.055],[-.08,.02],[-.065,0],[-.016,0],[0,.013],[.005,.027],[.005,.055]]);
     mesh(lid,frame,silver,0,2,0);
     face(lid,5.955,3.93,.132,ink(0x101012),0,2,.008);
-    const display = face(lid,5.8,3.625,.066,printed(wallpaper()),0,2.063,.012);
+    await photo.decode();
+    const display = face(lid,5.8,3.625,.066,printed(wallpaper(photo)),0,2.063,.012);
     // The display occludes most of the lid during the push-in. Write depth first.
     display.renderOrder=-1;
     const welcome = printed(desktop(icons.filter(Boolean)));
@@ -281,7 +261,10 @@ async function start() {
         const distance = startDelta.z * Math.pow(endDistance/startDelta.z,push);
         camera.zoom = Math.pow(startZoom,1-push);
         camera.quaternion.identity().slerp(rotation,align);
-        delta.set(startDelta.x*(1-align),startDelta.y*(1-align),distance);
+        // On a phone the display is wider than the viewport. Follow the
+        // portrait into the desktop instead of cropping through the face.
+        const focusX = .155 * 5.8 * .855 * (1-segment(camera.aspect,.84,1.6));
+        delta.set(startDelta.x*(1-align)+focusX*align,startDelta.y*(1-align),distance);
         camera.position.copy(center).add(delta.applyQuaternion(camera.quaternion));
         camera.updateProjectionMatrix();
         // An off-axis lens keeps the original hero framing at the start.
@@ -297,7 +280,7 @@ async function start() {
     function finish() {
         if (!flight) return;
         flight = null;
-        button.append(canvas);
+        button.insertBefore(canvas,button.querySelector('.device-hint'));
         canvas.classList.remove('travel');
         camera.position.copy(origin);
         camera.quaternion.identity();
@@ -315,7 +298,10 @@ async function start() {
     window.addEventListener('resize',()=>{ if (flight) sizeViewport(); });
     // Direct service links use the same desktop without replaying the flight.
     display.material.map.image.toBlob(blob=>{
-        if (blob) viewer.style.setProperty('--wallpaper','url('+URL.createObjectURL(blob)+')');
+        if (blob) {
+            viewer.style.setProperty('--wallpaper','url('+URL.createObjectURL(blob)+')');
+            viewer.style.setProperty('--framing','72% 50%');
+        }
     },'image/webp',.91);
 
     // Render on demand. Pointer movement springs back to a fixed resting pose.

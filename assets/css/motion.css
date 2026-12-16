@@ -1,6 +1,94 @@
-/* View timelines run in both scroll directions. The default layout is the
-   finished pose, including on browsers without scroll-driven animations. */
+/* Text stays in its final, readable position unless an entrance is running. */
+.h2.typeset::after { content: none; }
+.typeset > span { display: inline-block; transform-origin: 0 100%; }
+.typeset > span:last-child::after { content: '.'; color: var(--accent); }
+.counter { display: inline-block; overflow: hidden; vertical-align: -.12em; line-height: 1; }
+.counter > span { display: block; position: relative; }
+.counter [aria-hidden] { position: absolute; bottom: 100%; left: 0; }
+.counter [aria-hidden]::before { content: attr(data-frames); white-space: pre; }
+
 @media (prefers-reduced-motion: no-preference) {
+    /* The words settle in reading order. Keep each line break responsive. */
+    .typeset.arrived > span {
+        animation: typeset .74s cubic-bezier(.16,.76,.2,1) var(--beat) backwards;
+    }
+    @keyframes typeset {
+        from { opacity: .29; transform: perspective(700px) translateY(30%) rotateX(-49deg); }
+        to { opacity: 1; transform: none; }
+    }
+    .lede.arrived, .clients-h.arrived, .where.arrived, .socials.arrived > li,
+    .reviews.arrived .quote[aria-hidden=false] figcaption,
+    .form-ticket .ticket-no.arrived, .field.arrived label {
+        animation: copy-in .58s var(--ease) var(--delay) backwards;
+    }
+    @keyframes copy-in {
+        from { opacity: .35; translate: 0 17px; }
+        to { opacity: 1; translate: 0 0; }
+    }
+    .socials.arrived > li:nth-child(2) { --delay: 70ms; }
+    .socials.arrived > li:nth-child(3) { --delay: 140ms; }
+
+    /* Move only the ink inside the row. Click targets stay where they are. */
+    .svc.arrived h3, .roles li.arrived h3,
+    .reviews.arrived .quote[aria-hidden=false] blockquote {
+        animation: slide-copy .6s var(--ease) var(--delay) backwards;
+    }
+    .svc.arrived p, .roles li.arrived div p, .roles li.arrived .role-meta {
+        animation: slide-copy .62s var(--ease) calc(var(--delay) + 80ms) backwards;
+    }
+    @keyframes slide-copy {
+        from { opacity: .44; translate: 14px 0; }
+        to { opacity: 1; translate: 0 0; }
+    }
+    .stats.arrived .counter > span {
+        animation: count .94s cubic-bezier(.18,.63,.22,1) var(--beat) backwards;
+    }
+    @keyframes count { from { transform: translateY(600%); } to { transform: none; } }
+    .stats.arrived dd > span[aria-hidden] {
+        display: inline-block;
+        animation: star .68s var(--ease) .24s backwards;
+    }
+    @keyframes star {
+        from { scale: .4; rotate: -100deg; }
+        65% { scale: 1.17; }
+        to { scale: 1; rotate: 0deg; }
+    }
+    .roles li.arrived .role-yr {
+        animation: date .62s var(--ease) var(--delay) backwards;
+        transform-origin: left;
+    }
+    @keyframes date {
+        from { opacity: .5; transform: perspective(360px) rotateY(44deg); }
+        to { opacity: 1; transform: none; }
+    }
+    .logos li.arrived img {
+        animation: logo-wave .64s var(--ease) var(--delay) backwards;
+    }
+    @keyframes logo-wave {
+        from { opacity: .15; translate: 0 24px; scale: .76; }
+        70% { translate: 0 -3px; scale: 1; }
+        to { translate: 0 0; scale: 1; }
+    }
+    .field { position: relative; }
+    .field.arrived::after, .mail.arrived::before {
+        content: ''; position: absolute; inset: auto 0 0; height: 2px;
+        background: var(--accent); pointer-events: none; transform-origin: left;
+        animation: draw-line .85s var(--ease) var(--delay) both;
+    }
+    .mail.arrived { position: relative; }
+    @keyframes draw-line {
+        from { transform: scaleX(0); }
+        65% { transform: scaleX(1); opacity: .9; }
+        to { transform: scaleX(1); opacity: 0; }
+    }
+    .form-ticket button.arrived svg {
+        animation: send-arrow .62s var(--ease) var(--delay) backwards;
+    }
+    @keyframes send-arrow {
+        from { translate: -12px 12px; opacity: .2; }
+        to { translate: 0 0; opacity: 1; }
+    }
+
     .pass.released {
         animation: release-pass 1.12s ease-in-out var(--delay) backwards;
     }
@@ -28,18 +116,6 @@
             animation-timeline: scroll(root);
         }
         @keyframes trace { from { transform: scaleX(0); } to { transform: scaleX(1); } }
-
-        /* Unfold the section titles around the same axis as the laptop lid. */
-        main .h2 {
-            transform-origin: 50% 100%;
-            animation: unfold cubic-bezier(.2,.6,.28,1) both;
-            animation-timeline: view();
-            animation-range: entry 0% cover 29%;
-        }
-        @keyframes unfold {
-            from { transform: perspective(1000px) rotateX(-42deg) translateY(18%); }
-            to { transform: none; }
-        }
 
         /* A printed rule draws across each service before its preview control. */
         .svc { view-timeline-name: --service; }
