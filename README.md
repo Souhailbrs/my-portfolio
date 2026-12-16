@@ -1,42 +1,21 @@
-# Souhail Bourassi — portfolio
+﻿# Souhail Bourassi — portfolio
 
-A static, single-page portfolio. It opens on a photographic hero and then dives into a laptop that walks through the eight services. There is no build step: serve the folder with any static server, such as VS Code Live Server or `npx http-server`.
+A static portfolio with a Three.js studio and eight interactive service previews. Serve the folder over HTTP so the browser can load the local JavaScript modules.
 
-## Files
+## Run locally
 
-- `index.html`: all content and markup.
-- `assets/css/site.css`: the only stylesheet. The design tokens at the top under `:root` take their palette from the photo: panel navy-black, bone wall and brass.
-- `assets/js/site.js`: handles the stage modes, the scroll, key and touch capture, the camera dive, case switching, the badge swing and the nav that tucks away on scroll.
-- `assets/imgs/hero/`: the hero photo (`souhail-*.webp`), a matching background-free cutout (`souhail-cut-*.webp`) and the badge crop.
+From this directory, run `python -m http.server 8000 --bind 127.0.0.1` and visit [the portfolio](http://127.0.0.1:8000/). VS Code Live Server works too. No build or npm installation is required. Deploy the directory to any static host that serves JavaScript modules.
 
-## Hero
+## Editing
 
-The layers are listed from back to front:
+- **index.html** contains the profile, service previews, experience, certificates, reviews and original Getform contact form.
+- **assets/js/studio.js** builds the laptop and its reversible camera move in Three.js 0.180.0. The camera starts at the current pointer angle and aligns with the display as it moves closer. The wallpaper stays in view while the live desktop appears.
+- **assets/js/objects.js** shares an offscreen renderer between the service keypad, chat bubbles and contact envelope. **assets/js/geometry.js** contains shared mesh and texture helpers. Static renders live in **assets/imgs/studio/**.
+- **assets/js/site.js** keeps the sticky header in sync with the visible section and controls the mobile menu, local time, dialogs and review stack. Click the laptop, its services prompt or Explore my work to open the desktop. Select a dock icon, use the arrows or swipe to switch demos. Escape reverses the camera move. The service list and keypad open previews directly.
+- **assets/css/site.css** holds the palette, fonts, page sections and app illustrations. **assets/css/studio.css** styles the hero and navigation. **assets/css/workspace.css** styles the desktop, objects and interactive sections.
+- **assets/css/motion.css** uses native scroll timelines for the progress line, titles, services, toolkit, review deck and footer. The passes swing when they enter view. The laptop hinge and section sculptures follow scroll position in **studio.js** and **objects.js**.
+- **assets/imgs/hero/studio.webp** is a still render of the scene, displayed during startup or when WebGL is unavailable. **share.jpg** is the social preview.
+- **souhail-banner-1584x396.png** and **souhail-banner.png** (3168 × 792) are standalone 4:1 profile covers. Edit **linkedin-cover.html** and capture it at 1584 × 396 with 1× or 2× pixel density to update the exports. The left margin leaves room for a profile photo.
+- **assets/fonts** contains local Inter Tight and JetBrains Mono fonts and licenses. **assets/vendor** contains the local Three.js ES modules and MIT license.
 
-1. **Photo:** fills the frame (`.scene` sizes it with container units, never cropping more than 15% off the top).
-2. **`BOURASSI` wordmark:** passes behind the person.
-3. **Cutout:** the same photo without its background, drawn in exactly the same position.
-4. **Script, laptop, badge:** the handwritten line, the CSS laptop and the lanyard badge.
-
-Because the photo and the cutout line up exactly, the head appears in front of the wordmark. To replace the photo, regenerate both images at the same size.
-
-## Laptop dive and cases
-
-The dive into the laptop starts in any of these ways:
-
-- scroll, ↓, Page Down or Space at the top of the page;
-- a swipe up on touch screens;
-- clicking the laptop, the scroll hint or "See the 8 services".
-
-The camera then zooms into the laptop screen and the case viewer opens. Each case has a punched ticket, a description and a live HTML preview of the service (an orders app, a cloud flow, a SharePoint hub, the Microsoft 365 admin center, Intune, a PowerShell runbook, Purview labels and a Daxium-Air form). Switching cases slides the old one out and the new one in from the side you are heading to; each preview then builds itself once and keeps a quiet loop.
-
-- **Moving between cases:** scroll, the arrow keys, the round buttons or the progress bars.
-- **Leaving:** scrolling past case 08 continues to the rest of the page, and scrolling back up to the top returns to the cases. "my studio", the SB logo and going back from case 01 all zoom out to the photo.
-- **From the page below:** the "See it on screen" buttons in the services list open their case.
-
-## Behaviour
-
-- **Below the stage:** headings rise word by word, the stats count up, the certificate passes drop from a rail and swing on hover, the client logos ripple in, and a soft light follows the pointer on the dark sections. The script adds `html.fx` only when motion is allowed, so without JavaScript everything is visible at rest.
-- **Reduced motion:** visitors who set `prefers-reduced-motion` get an instant switch instead of the zoom, and no animation.
-- **Short phone screens:** the badge and laptop are hidden and the cases open with a fade.
-- **Contact form:** still posts to the existing Getform endpoint.
+Reduced motion skips the opening animation, scroll choreography, pointer tilt and camera transition. Browsers without scroll timelines display the finished layouts. The portfolio sections are readable without WebGL.

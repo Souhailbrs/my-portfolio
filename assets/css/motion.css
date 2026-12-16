@@ -1,0 +1,113 @@
+/* View timelines run in both scroll directions. The default layout is the
+   finished pose, including on browsers without scroll-driven animations. */
+@media (prefers-reduced-motion: no-preference) {
+    .pass.released {
+        animation: release-pass 1.12s ease-in-out var(--delay) backwards;
+    }
+    @keyframes release-pass {
+        from { rotate: calc(-1.7 * var(--swing)); }
+        32% { rotate: calc(.68 * var(--swing)); }
+        64% { rotate: calc(-.44 * var(--swing)); }
+        86% { rotate: calc(.12 * var(--swing)); }
+        to { rotate: 0deg; }
+    }
+    .pass.released .seal::after {
+        content: ""; grid-area: 1/1; z-index: 2; height: 100%; width: 100%; border-radius: 50%;
+        background: linear-gradient(115deg,transparent 39%,#fff9 49%,transparent 59%) no-repeat 100% 0 / 320% 100%;
+        animation: glint .86s var(--ease) calc(var(--delay) + .38s) both;
+    }
+    @keyframes glint { to { background-position: 0% 0; } }
+    @media (max-width: 760px) {
+        .pass.released { --delay: 0ms !important; }
+    }
+    @supports (animation-timeline: view()) and (animation-range: entry 0% cover 30%) {
+        .mast::after {
+            content: ""; position: absolute; bottom: 0; inset-inline: calc(50% - 50vw);
+            height: 2px; background: var(--accent); pointer-events: none;
+            transform-origin: left; animation: trace linear both;
+            animation-timeline: scroll(root);
+        }
+        @keyframes trace { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+        /* Unfold the section titles around the same axis as the laptop lid. */
+        main .h2 {
+            transform-origin: 50% 100%;
+            animation: unfold cubic-bezier(.2,.6,.28,1) both;
+            animation-timeline: view();
+            animation-range: entry 0% cover 29%;
+        }
+        @keyframes unfold {
+            from { transform: perspective(1000px) rotateX(-42deg) translateY(18%); }
+            to { transform: none; }
+        }
+
+        /* A printed rule draws across each service before its preview control. */
+        .svc { view-timeline-name: --service; }
+        .svc::before {
+            content: ""; position: absolute; inset: -1px 0 auto; height: 1px;
+            background: var(--accent-light); transform-origin: left; pointer-events: none;
+            animation: rule linear both;
+            animation-timeline: --service;
+            animation-range: entry 0% cover 26%;
+        }
+        @keyframes rule {
+            from { transform: scaleX(0); opacity: .75; }
+            70% { transform: scaleX(1); opacity: .45; }
+            to { transform: scaleX(1); opacity: 0; }
+        }
+        .svc > img {
+            animation: stamp var(--ease) both;
+            animation-timeline: --service;
+            animation-range: entry 0% cover 19%;
+        }
+        @keyframes stamp {
+            from { scale: .6; rotate: -24deg; }
+            to { scale: 1; rotate: 0deg; }
+        }
+
+        /* The toolkit tips forward as each row of keys seats in its tray. */
+        .toolkit {
+            animation: tray ease-out both;
+            animation-timeline: view();
+            animation-range: entry 0% cover 44%;
+        }
+        @keyframes tray {
+            from { rotate: x 26deg; scale: .86; }
+            to { rotate: x 0deg; scale: 1; }
+        }
+        .tools li {
+            animation: key-seat var(--ease) both;
+            animation-timeline: view();
+            animation-range: entry 0% cover 21%;
+        }
+        @keyframes key-seat {
+            from { translate: 0 22px; scale: .86; }
+            83% { translate: 0 3px; scale: 1; }
+            to { translate: 0; scale: 1; }
+        }
+
+        /* Fan the back cards out from behind the current review. The review
+           buttons animate transform independently of these two properties. */
+        .stacked { view-timeline-name: --deck; }
+        .stacked .quote {
+            animation: stack ease-out both;
+            animation-timeline: --deck;
+            animation-range: entry 0% cover 40%;
+        }
+        @keyframes stack {
+            from { rotate: calc(-6deg + 4deg * var(--depth)); translate: 0 44px; }
+            to { rotate: 0deg; translate: 0; }
+        }
+        .footer-word { view-timeline-name: --signature; }
+        .footer-word > i, .footer-word > span {
+            display: inline-block; font-style: normal; transform-origin: 50% 85%;
+            animation: sign-off cubic-bezier(.24,.65,.24,1) both;
+            animation-timeline: --signature;
+            animation-range: entry var(--start) entry calc(var(--start) + 62%);
+        }
+        @keyframes sign-off {
+            from { transform: perspective(750px) translateY(40%) rotateX(-64deg); }
+            to { transform: none; }
+        }
+    }
+}
